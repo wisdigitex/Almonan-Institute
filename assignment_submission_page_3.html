@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assignment Submission Page</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col text-[#111618] dark:text-[#e0e0e0]">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-[#1a2c35] border-b border-[#f0f3f4] dark:border-[#2a3c45] shadow-sm">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-8 py-3 flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-primary text-sm font-medium leading-normal transition-colors" href="#">Courses</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Grades</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Calendar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="hidden md:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-[#f0f3f4] dark:bg-[#23333e]">
+<div class="text-[#617c89] flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-[#111618] dark:text-white text-sm focus:ring-0 placeholder:text-[#617c89]" placeholder="Search courses..."/>
+</div>
+</label>
+<button class="flex items-center justify-center rounded-full size-10 bg-[#f0f3f4] dark:bg-[#23333e] text-[#111618] dark:text-white hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e] transition-colors relative">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border border-white dark:border-[#23333e]"></span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-white dark:ring-[#1a2c35]" data-alt="Student profile avatar showing a smiling young person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_8fDPdDHLM93M8OQ3nQnCSoQbLxMx20OC0SQCaqYlzQf2e5BZV3AVGvbkW_0r8UMFlSqPxoOwSoF7kqZ67qDE-oRxZud-E3whNvmvbpPTOKXRDRUgnDIFfakTrlcba15-sVqEAVgJbfffRCdIPu2K5OgqGL_j2uUb5Wn6fCFgyNcKH7P_GuB2bAXxnsmKvDQCOfzixCMfDwj8wQ1-tva0MY-Dl_6gf2rAR44XdkgjcBOtaVn1mkjndxLC7EDGAK3HA_DwPKVf66hj");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-4 sm:px-8 py-6">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap items-center gap-2 mb-6 text-sm">
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Course 101</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Assignments</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-[#111618] dark:text-white font-medium">Week 3 Essay</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Assignment Details (Context) -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Heading Section -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-wrap justify-between items-start gap-4">
+<div class="flex flex-col gap-2">
+<h1 class="text-[#111618] dark:text-white text-3xl md:text-4xl font-bold leading-tight tracking-[-0.02em]">
+                                Week 3: History of Modern Art Essay
+                            </h1>
+<div class="flex items-center gap-2">
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide">Course 101</span>
+<span class="text-[#617c89] dark:text-[#94a3b8] text-base font-normal">Art History — Prof. Sarah Jenkins</span>
+</div>
+</div>
+<div class="flex items-center px-3 py-1.5 bg-[#f0f3f4] dark:bg-[#23333e] rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45]">
+<span class="text-[#111618] dark:text-white text-sm font-bold">100 Points</span>
+</div>
+</div>
+</div>
+<!-- Meta Data (Description List style) -->
+<div class="grid grid-cols-2 gap-4 py-4 border-y border-[#dbe2e6] dark:border-[#2a3c45]">
+<div class="flex flex-col gap-1">
+<p class="text-[#617c89] dark:text-[#94a3b8] text-xs font-medium uppercase tracking-wider">Due Date</p>
+<div class="flex items-center gap-2 text-[#111618] dark:text-white font-medium">
+<span class="material-symbols-outlined text-primary text-[20px]">calendar_month</span>
+<span>Oct 24, 11:59 PM</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-[#617c89] dark:text-[#94a3b8] text-xs font-medium uppercase tracking-wider">Time Remaining</p>
+<div class="flex items-center gap-2 text-orange-600 dark:text-orange-400 font-medium">
+<span class="material-symbols-outlined text-[20px]">timer</span>
+<span>2 days, 4 hours</span>
+</div>
+</div>
+</div>
+<!-- Body / Instructions -->
+<div class="prose dark:prose-invert max-w-none text-[#111618] dark:text-[#e0e0e0]">
+<h3 class="text-lg font-bold mb-2">Assignment Instructions</h3>
+<p class="text-base leading-relaxed mb-4">
+                        Please upload your essay in PDF format. The essay should explore the transition from Realism to Impressionism in the late 19th century, focusing on the works of Monet and Renoir.
+                    </p>
+<ul class="list-disc pl-5 space-y-2 mb-4 text-base leading-relaxed">
+<li>Ensure you have cited at least three scholarly sources using MLA format.</li>
+<li>Minimum word count: 1500 words.</li>
+<li>Include a cover page with your name, date, and student ID.</li>
+</ul>
+<p class="text-sm text-[#617c89] dark:text-[#94a3b8] italic">
+                        Note: Late submissions will be penalized 10% per day.
+                    </p>
+</div>
+<!-- Resources Attachment (Optional Context) -->
+<div class="flex flex-col gap-3 mt-2">
+<h4 class="text-sm font-bold uppercase text-[#617c89] dark:text-[#94a3b8]">Attached Resources</h4>
+<a class="flex items-center gap-3 p-3 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f0f3f4] dark:hover:bg-[#23333e] transition-colors group" href="#">
+<div class="size-10 rounded bg-red-50 dark:bg-red-900/20 flex items-center justify-center text-red-500">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-[#111618] dark:text-white group-hover:text-primary transition-colors">Grading_Rubric_Week3.pdf</span>
+<span class="text-xs text-[#617c89] dark:text-[#94a3b8]">245 KB</span>
+</div>
+<span class="material-symbols-outlined ml-auto text-[#617c89] dark:text-[#94a3b8]">download</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Submission Card (Action) -->
+<div class="lg:col-span-5">
+<div class="sticky top-24 bg-white dark:bg-[#1a2c35] rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden flex flex-col">
+<div class="p-6 border-b border-[#f0f3f4] dark:border-[#2a3c45] bg-gray-50/50 dark:bg-[#1e323c]">
+<h3 class="text-lg font-bold text-[#111618] dark:text-white">Your Work</h3>
+<p class="text-sm text-[#617c89] dark:text-[#94a3b8]">Upload your files to submit.</p>
+</div>
+<div class="p-6 flex flex-col gap-6">
+<!-- Drag & Drop Zone -->
+<div class="relative group cursor-pointer">
+<input class="absolute inset-0 w-full h-full opacity-0 z-10 cursor-pointer" type="file"/>
+<div class="flex flex-col items-center justify-center gap-3 p-8 rounded-xl border-2 border-dashed border-primary/30 bg-primary/5 dark:bg-primary/10 group-hover:border-primary group-hover:bg-primary/10 transition-all text-center">
+<div class="size-12 rounded-full bg-white dark:bg-[#23333e] flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-2xl">cloud_upload</span>
+</div>
+<div>
+<p class="text-sm font-bold text-[#111618] dark:text-white">Click to upload or drag and drop</p>
+<p class="text-xs text-[#617c89] dark:text-[#94a3b8] mt-1">PDF, DOCX, or TXT (Max 10MB)</p>
+</div>
+</div>
+</div>
+<!-- File List (Simulated Uploaded File) -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-[#f6f7f8] dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] group">
+<div class="size-10 min-w-10 rounded bg-white dark:bg-[#1a2c35] flex items-center justify-center text-red-500 shadow-sm border border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-medium text-[#111618] dark:text-white truncate">Modern_Art_History_Essay_Draft_v2.pdf</p>
+<p class="text-xs text-[#617c89] dark:text-[#94a3b8]">1.2 MB • Uploaded just now</p>
+</div>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-[#2a3c45] text-[#617c89] hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Comment Box -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-[#111618] dark:text-white">Comments (Optional)</label>
+<div class="relative">
+<span class="absolute top-3 left-3 text-[#617c89]">
+<span class="material-symbols-outlined text-[20px]">chat_bubble_outline</span>
+</span>
+<textarea class="w-full pl-10 pr-4 py-3 bg-[#f6f7f8] dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] rounded-lg text-sm text-[#111618] dark:text-white placeholder:text-[#617c89] focus:ring-2 focus:ring-primary/50 focus:border-primary resize-none min-h-[100px]" placeholder="Add a note to your professor..."></textarea>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3 pt-2">
+<button class="flex items-center justify-center gap-2 w-full h-12 bg-primary hover:bg-sky-500 text-white font-bold rounded-lg transition-all shadow-md hover:shadow-lg">
+<span class="material-symbols-outlined">send</span>
+                                Submit Assignment
+                            </button>
+<button class="flex items-center justify-center w-full h-10 bg-transparent hover:bg-[#f0f3f4] dark:hover:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] font-medium rounded-lg transition-colors text-sm">
+                                Save Draft
+                            </button>
+</div>
+</div>
+</div>
+<!-- Helper / Policy text -->
+<p class="text-xs text-center text-[#617c89] dark:text-[#94a3b8] mt-4 px-4">
+                    By submitting, you agree to the <a class="underline hover:text-primary" href="#">Academic Integrity Policy</a>.
+                </p>
+</div>
+</div>
+</main>
+</body></html>

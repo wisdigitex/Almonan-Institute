@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Course Learn Page - Student Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111618] dark:text-white transition-colors duration-200">
+<div class="flex flex-col min-h-screen">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#dbe2e6] dark:border-[#2a3b47] bg-white dark:bg-[#1a262d] px-6 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<!-- Search hidden on small screens -->
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-[#617c89] flex border-none bg-[#f0f3f4] dark:bg-[#2a3b47] items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111618] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f0f3f4] dark:bg-[#2a3b47] focus:border-none h-full placeholder:text-[#617c89] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Search courses..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex items-center gap-4 sm:gap-8">
+<div class="hidden lg:flex items-center gap-6">
+<a class="text-[#111618] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">My Courses</a>
+<a class="text-[#111618] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Community</a>
+</div>
+<div class="flex gap-3">
+<button class="flex size-10 cursor-pointer items-center justify-center overflow-hidden rounded-full hover:bg-[#f0f3f4] dark:hover:bg-[#2a3b47] text-[#111618] dark:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 border-2 border-white dark:border-[#2a3b47] shadow-sm cursor-pointer" data-alt="User profile picture placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcauucm__MdqUUWgo0lyKx1z5KXus3-aufLfgN9wvV7ADU5yesK_JVUNWM8SRlX7DRYbh30eL61ew-7B0wL-HC6qk_CfIkL4KjYNB-saKXwttzqJICCV-mMEAm34I2jHfUjgn9ihwl-ZnstUr-sBoLiPn3ZpQU0Abbny9xDYe0jlcq-ypxYmJ0y3CIolJiOngeaJRgMN04K-jJrPVSQmLk-CNqse_MLXfIo6Z9XRA6iEQnI3nm0KOhSmy0qB7Hd8utzpeqHG6s7ANN");'></div>
+</div>
+</div>
+</header>
+<!-- Main Layout -->
+<main class="flex-1 flex flex-col lg:flex-row h-[calc(100vh-65px)] overflow-hidden">
+<!-- Sidebar (Modules) - Scrollable independent of content -->
+<aside class="w-full lg:w-[360px] lg:flex-shrink-0 bg-white dark:bg-[#152228] border-r border-[#dbe2e6] dark:border-[#2a3b47] flex flex-col h-full overflow-hidden">
+<!-- Course Header in Sidebar -->
+<div class="p-6 border-b border-[#dbe2e6] dark:border-[#2a3b47]">
+<div class="flex items-center gap-2 mb-4 text-xs font-medium text-[#617c89] dark:text-gray-400">
+<a class="hover:underline flex items-center gap-1" href="#"><span class="material-symbols-outlined text-[14px]">arrow_back</span> Back to Course Home</a>
+</div>
+<h1 class="text-[#111618] dark:text-white text-xl font-bold leading-tight mb-4">Introduction to UX Design</h1>
+<!-- Progress -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<span class="text-xs font-bold uppercase tracking-wider text-[#617c89] dark:text-gray-400">Course Progress</span>
+<span class="text-sm font-bold text-primary">45%</span>
+</div>
+<div class="h-2 w-full bg-[#e5e9eb] dark:bg-[#2a3b47] rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[45%] rounded-full"></div>
+</div>
+<p class="text-xs text-[#617c89] dark:text-gray-500 mt-1">12/26 Lessons Completed</p>
+</div>
+</div>
+<!-- Scrollable Module List -->
+<div class="flex-1 overflow-y-auto no-scrollbar p-4 space-y-3">
+<!-- Module 1: Completed -->
+<details class="group bg-white dark:bg-[#1a262d] rounded-lg border border-[#e5e9eb] dark:border-[#2a3b47] overflow-hidden">
+<summary class="flex cursor-pointer items-center justify-between px-4 py-3 bg-green-50/50 dark:bg-green-900/10 hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors">
+<div class="flex items-center gap-3">
+<div class="size-6 rounded-full bg-green-500 flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</div>
+<span class="text-sm font-bold text-[#111618] dark:text-white">Module 1: Design Basics</span>
+</div>
+<span class="material-symbols-outlined text-[#617c89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-4 py-2 bg-white dark:bg-[#1a262d] flex flex-col gap-1">
+<a class="flex items-center gap-3 py-2 px-2 rounded hover:bg-gray-50 dark:hover:bg-[#2a3b47] group/item opacity-60" href="#">
+<span class="material-symbols-outlined text-[18px] text-green-600">check_circle</span>
+<span class="text-sm text-gray-600 dark:text-gray-300 line-through">1.1 What is UX?</span>
+</a>
+<a class="flex items-center gap-3 py-2 px-2 rounded hover:bg-gray-50 dark:hover:bg-[#2a3b47] group/item opacity-60" href="#">
+<span class="material-symbols-outlined text-[18px] text-green-600">check_circle</span>
+<span class="text-sm text-gray-600 dark:text-gray-300 line-through">1.2 Design Thinking</span>
+</a>
+</div>
+</details>
+<!-- Module 2: Active -->
+<details class="group bg-white dark:bg-[#1a262d] rounded-lg border border-[#e5e9eb] dark:border-[#2a3b47] overflow-hidden" open="">
+<summary class="flex cursor-pointer items-center justify-between px-4 py-3 bg-white dark:bg-[#1a262d] hover:bg-gray-50 dark:hover:bg-[#2a3b47] transition-colors border-b border-[#e5e9eb] dark:border-[#2a3b47]">
+<div class="flex items-center gap-3">
+<div class="size-6 rounded-full border-2 border-primary flex items-center justify-center text-primary shrink-0">
+<span class="text-[10px] font-bold">2</span>
+</div>
+<span class="text-sm font-bold text-[#111618] dark:text-white">Module 2: Research Methods</span>
+</div>
+<span class="material-symbols-outlined text-[#617c89] transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="flex flex-col">
+<!-- Completed Lesson -->
+<a class="flex items-center gap-3 py-3 px-4 border-l-4 border-transparent hover:bg-gray-50 dark:hover:bg-[#2a3b47]" href="#">
+<span class="material-symbols-outlined text-[18px] text-green-600">check_circle</span>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-500 dark:text-gray-400">2.1 User Interviews</span>
+<span class="text-[10px] text-gray-400 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">play_circle</span> Video • 10m</span>
+</div>
+</a>
+<!-- Active Lesson -->
+<a class="flex items-center gap-3 py-3 px-4 bg-primary/5 dark:bg-primary/20 border-l-4 border-primary" href="#">
+<span class="material-symbols-outlined text-[18px] text-primary">radio_button_checked</span>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-primary">2.2 Creating Personas</span>
+<span class="text-[10px] text-primary/80 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">article</span> Reading • 15m</span>
+</div>
+</a>
+<!-- Upcoming Lesson -->
+<a class="flex items-center gap-3 py-3 px-4 border-l-4 border-transparent hover:bg-gray-50 dark:hover:bg-[#2a3b47]" href="#">
+<span class="material-symbols-outlined text-[18px] text-gray-300 dark:text-gray-600">radio_button_unchecked</span>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-[#111618] dark:text-gray-300">2.3 Quiz: Research Methods</span>
+<span class="text-[10px] text-gray-400 dark:text-gray-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">quiz</span> Quiz • 10 Questions</span>
+</div>
+</a>
+</div>
+</details>
+<!-- Module 3: Locked -->
+<details class="group bg-white dark:bg-[#1a262d] rounded-lg border border-[#e5e9eb] dark:border-[#2a3b47] overflow-hidden opacity-70">
+<summary class="flex cursor-pointer items-center justify-between px-4 py-3 bg-gray-50 dark:bg-[#232e35]">
+<div class="flex items-center gap-3">
+<div class="size-6 rounded-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center text-gray-500 dark:text-gray-400 shrink-0">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+</div>
+<span class="text-sm font-medium text-gray-500 dark:text-gray-400">Module 3: Ideation Techniques</span>
+</div>
+<span class="material-symbols-outlined text-[#617c89]">lock</span>
+</summary>
+</details>
+</div>
+<!-- Helper/Support Link -->
+<div class="p-4 border-t border-[#dbe2e6] dark:border-[#2a3b47] bg-gray-50 dark:bg-[#1a262d]">
+<a class="flex items-center justify-center gap-2 text-sm font-medium text-[#617c89] hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span>
+                        Need help with this course?
+                    </a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<section class="flex-1 overflow-y-auto bg-background-light dark:bg-background-dark p-4 md:p-8 lg:p-10">
+<div class="max-w-[900px] mx-auto w-full flex flex-col gap-6">
+<!-- Breadcrumbs & Nav (Mobile only, sidebar handles desktop) -->
+<div class="lg:hidden flex items-center gap-2 text-sm text-[#617c89] dark:text-gray-400 mb-2">
+<span class="font-medium text-primary">Mod 2</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="truncate">2.2 Creating Personas</span>
+</div>
+<!-- Lesson Header -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="bg-blue-100 dark:bg-blue-900 text-primary text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Reading</span>
+<span class="text-[#617c89] dark:text-gray-400 text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 15 min read
+                            </span>
+</div>
+<h1 class="text-3xl md:text-4xl font-bold text-[#111618] dark:text-white leading-tight">Creating Effective User Personas</h1>
+</div>
+<!-- Content Viewer Card -->
+<div class="bg-white dark:bg-[#1a262d] rounded-xl shadow-sm border border-[#dbe2e6] dark:border-[#2a3b47] overflow-hidden">
+<!-- Featured Media (Placeholder for Image/Video) -->
+<div class="w-full aspect-video bg-gray-100 dark:bg-gray-800 relative group cursor-pointer" data-alt="Team brainstorming on a whiteboard creating user personas" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBxP9vknD5q35AwTK8WDbEV3kcNVhM6WVupx_666fYzDKF-2S7-gEu7FabvVS-B4U57vssCHv9O4feJlrl3q2DSn1sdOiJaFqnRsFO3FWF_4c43h9oOhRis1MNjoOKtwUNeRSpvYSdz_hCK8PNbhMVE-TG0lZeovhVzCMs0Xk7l85E7kWN-fn1i2uD8zeKeRcWb9OqOS1RlzJvKj1XmLl8PQxmOVe9HOCz8TP889AqqZ-sLm_FbJAeJwdPNCluDurcSRmeQunWubpCT'); background-size: cover; background-position: center;">
+<!-- Overlay Gradient -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<!-- Play Button Placeholder (if video) or Icon -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-white text-[32px]">article</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 text-white">
+<p class="text-sm font-medium opacity-90">Cover Image: Team Workshop</p>
+</div>
+</div>
+<!-- Content Tabs -->
+<div class="flex border-b border-[#dbe2e6] dark:border-[#2a3b47] px-6">
+<button class="px-4 py-4 text-sm font-bold text-primary border-b-2 border-primary relative top-[1px]">Lesson Content</button>
+<button class="px-4 py-4 text-sm font-medium text-[#617c89] hover:text-[#111618] dark:text-gray-400 dark:hover:text-white transition-colors">Resources (2)</button>
+<button class="px-4 py-4 text-sm font-medium text-[#617c89] hover:text-[#111618] dark:text-gray-400 dark:hover:text-white transition-colors">Discussion</button>
+<button class="px-4 py-4 text-sm font-medium text-[#617c89] hover:text-[#111618] dark:text-gray-400 dark:hover:text-white transition-colors ml-auto flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">edit_note</span> My Notes
+                            </button>
+</div>
+<!-- Text Content Body -->
+<div class="p-6 md:p-8 space-y-6 text-[#111618] dark:text-gray-200 leading-relaxed">
+<p class="text-lg font-light text-[#617c89] dark:text-gray-300">
+                                In this lesson, we will explore how to synthesize your user research into actionable archetypes known as Personas. Personas are fictional characters, which you create based upon your research in order to represent the different user types that might use your service, product, site, or brand in a similar way.
+                            </p>
+<h3 class="text-xl font-bold mt-6">Why use Personas?</h3>
+<p>
+                                Creating personas will help you to understand your users' needs, experiences, behaviors and goals. Creating personas can help you step out of yourself. It can help you to recognize that different people have different needs and expectations, and it can also help you to identify with the user you're designing for.
+                            </p>
+<div class="bg-primary/5 dark:bg-primary/10 border-l-4 border-primary p-4 rounded-r-lg my-6">
+<h4 class="font-bold text-primary mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">lightbulb</span>
+                                    Key Takeaway
+                                </h4>
+<p class="text-sm">Personas make the design task at hand less complex, they guide your ideation processes, and they can help you to achieve the goal of creating a good user experience for your target user group.</p>
+</div>
+<h3 class="text-xl font-bold mt-6">4 Steps to Creating Personas</h3>
+<ul class="list-none space-y-3">
+<li class="flex items-start gap-3">
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white size-6 flex items-center justify-center rounded-full text-xs font-bold shrink-0 mt-0.5">1</span>
+<span><strong>Data Collection:</strong> Collect as much knowledge about the users as possible.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white size-6 flex items-center justify-center rounded-full text-xs font-bold shrink-0 mt-0.5">2</span>
+<span><strong>Hypothesis:</strong> Form a hypothesis of the various users within the focus area of the project.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white size-6 flex items-center justify-center rounded-full text-xs font-bold shrink-0 mt-0.5">3</span>
+<span><strong>Acceptance:</strong> Ensure all project participants agree on the hypothesis.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white size-6 flex items-center justify-center rounded-full text-xs font-bold shrink-0 mt-0.5">4</span>
+<span><strong>Establish number:</strong> Decide on the final number of personas. Usually 3-4 is sufficient.</span>
+</li>
+</ul>
+</div>
+<!-- Action Footer inside Card -->
+<div class="bg-[#fcfdfe] dark:bg-[#152228] border-t border-[#dbe2e6] dark:border-[#2a3b47] p-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+<button class="flex items-center gap-2 text-[#617c89] hover:text-[#111618] dark:text-gray-400 dark:hover:text-white font-medium transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+                                Previous Lesson
+                            </button>
+<div class="flex items-center gap-3">
+<label class="flex items-center gap-2 cursor-pointer select-none text-sm text-[#617c89] dark:text-gray-400 hover:text-primary transition-colors">
+<input class="rounded border-gray-300 text-primary focus:ring-primary w-4 h-4" type="checkbox"/>
+                                    Mark as complete
+                                </label>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg font-bold shadow-sm shadow-blue-500/30 flex items-center gap-2 transition-all">
+                                    Next Lesson
+                                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Links below content -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-white dark:bg-[#1a262d] p-4 rounded-lg border border-[#e5e9eb] dark:border-[#2a3b47] hover:border-primary/50 transition-colors group cursor-pointer">
+<div class="flex items-start justify-between mb-2">
+<div class="p-2 bg-purple-50 dark:bg-purple-900/20 rounded-lg text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined">forum</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">open_in_new</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white">Module Discussion Board</h4>
+<p class="text-xs text-[#617c89] mt-1">Join 24 other students discussing this topic</p>
+</div>
+<div class="bg-white dark:bg-[#1a262d] p-4 rounded-lg border border-[#e5e9eb] dark:border-[#2a3b47] hover:border-primary/50 transition-colors group cursor-pointer">
+<div class="flex items-start justify-between mb-2">
+<div class="p-2 bg-orange-50 dark:bg-orange-900/20 rounded-lg text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined">assignment</span>
+</div>
+<span class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">download</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white">Download Template</h4>
+<p class="text-xs text-[#617c89] mt-1">Persona_Template_v2.pdf (1.2MB)</p>
+</div>
+</div>
+<div class="h-10"></div> <!-- Bottom Spacer -->
+</div>
+</section>
+</main>
+</div>
+</body></html>

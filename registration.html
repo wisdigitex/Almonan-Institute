@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Registration - School Portal</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111618] dark:text-white font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f3f4] dark:border-slate-800 bg-white dark:bg-slate-900 px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4 text-[#111618] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<a href="index.html">
+<h2 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Almonan Institute</h2>
+</a>
+</div>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/10 hover:bg-primary/20 text-primary dark:text-primary-light text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Need Help?</span>
+</button>
+<a href="login.html">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-sky-500 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Login</span>
+</button>
+</a>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col">
+<!-- Hero Section -->
+<div class="w-full bg-white dark:bg-slate-900">
+<div class="w-full max-w-[960px] mx-auto px-4 py-8 md:py-12">
+<div class="@container">
+<div class="flex flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl overflow-hidden items-center justify-center p-8 md:p-16 min-h-[320px] relative" data-alt="Students studying together in a bright modern campus library" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVp9E__aKcbwB-8pkOVrRu-G2jO98u7oE3d9WgIqRDP5mdxJ-cVSh-0vkUmfx4X_hLxRb9-jEHLgtQ-HX8UGETOuoaJSTHV4q91oK03bNO9mQtY_7Qok_RFAX-wxX6NYrjO0PSGMpjnJ3TwS-YEtfRtrQ7ZpbEK679q5quzlfFNojlKilmIZXZJLbR4bwT6qRK1opCzwMg0rLLZeWjTgsh2np0ZtJMxb5ap6C5eH0dvfyCnS_d7MkIUwh5_aUT6vCHn8a9SisZUiK4");'>
+<div class="flex flex-col gap-3 text-center z-10 max-w-2xl">
+<h1 class="text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
+                                    Choose Your Learning Path
+                                </h1>
+<h2 class="text-white/90 text-base md:text-lg font-normal leading-relaxed">
+                                    Select the enrollment type that matches your study plan to begin your application. Join a community of over 10,000 students.
+                                </h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Selection Cards Section -->
+<div class="px-4 flex justify-center py-5 -mt-8 z-20">
+<div class="layout-content-container flex flex-col max-w-[960px] w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 px-4 py-3">
+<!-- Online Student Card -->
+<div class="group flex flex-col gap-6 rounded-xl border border-[#dbe2e6] dark:border-slate-700 bg-white dark:bg-slate-800 p-8 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="p-3 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined text-3xl">laptop_chromebook</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-primary bg-primary/10 px-3 py-1 rounded-full">Most Flexible</span>
+</div>
+<div>
+<h3 class="text-[#111618] dark:text-white text-2xl font-black leading-tight tracking-[-0.015em]">Distance Learning</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Perfect for working professionals</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Flexible schedule</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Global access anywhere</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Virtual campus events</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>24/7 Virtual labs access</span>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-12 px-4 bg-primary hover:bg-sky-500 text-white text-base font-bold leading-normal tracking-[0.015em] transition-colors mt-2 shadow-md hover:shadow-lg">
+                                Register Online
+                            </button>
+</div>
+<!-- On-Campus Card -->
+<div class="group flex flex-col gap-6 rounded-xl border border-[#dbe2e6] dark:border-slate-700 bg-white dark:bg-slate-800 p-8 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="p-3 bg-slate-100 dark:bg-slate-700 rounded-lg text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined text-3xl">apartment</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-full">Traditional</span>
+</div>
+<div>
+<h3 class="text-[#111618] dark:text-white text-2xl font-black leading-tight tracking-[-0.015em]">On-Campus Learning</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Full immersive experience</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 flex-1">
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>In-person lectures &amp; labs</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Dormitory access included</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Full Sports facilities</span>
+</div>
+<div class="flex items-center gap-3 text-[#111618] dark:text-slate-200 text-sm">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<span>Physical library access</span>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg h-12 px-4 bg-white border-2 border-primary text-primary hover:bg-primary/5 text-base font-bold leading-normal tracking-[0.015em] transition-colors mt-2">
+                                Register On-Campus
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="px-4 flex justify-center py-8">
+<div class="layout-content-container flex flex-col max-w-[800px] flex-1">
+<h2 class="text-[#111618] dark:text-white text-[24px] font-bold leading-tight tracking-[-0.015em] px-4 pb-6 text-center">Frequently Asked Questions</h2>
+<div class="flex flex-col px-4 gap-3">
+<details class="flex flex-col rounded-lg border border-[#dbe2e6] dark:border-slate-700 bg-white dark:bg-slate-800 px-[15px] py-[7px] group transition-all">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3">
+<p class="text-[#111618] dark:text-white text-sm font-medium leading-normal">Can I switch from Online to Offline later?</p>
+<span class="material-symbols-outlined text-[#111618] dark:text-white group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<p class="text-[#617c89] dark:text-slate-400 text-sm font-normal leading-relaxed pb-3 pt-1 pl-1">
+                                Yes, students can request a transfer between programs at the end of each semester, subject to availability and academic performance.
+                            </p>
+</details>
+<details class="flex flex-col rounded-lg border border-[#dbe2e6] dark:border-slate-700 bg-white dark:bg-slate-800 px-[15px] py-[7px] group transition-all">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3">
+<p class="text-[#111618] dark:text-white text-sm font-medium leading-normal">What documents are required for registration?</p>
+<span class="material-symbols-outlined text-[#111618] dark:text-white group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<p class="text-[#617c89] dark:text-slate-400 text-sm font-normal leading-relaxed pb-3 pt-1 pl-1">
+                                You will need your high school transcript, a valid ID, and a completed application form. International students may require additional visa documentation.
+                            </p>
+</details>
+<details class="flex flex-col rounded-lg border border-[#dbe2e6] dark:border-slate-700 bg-white dark:bg-slate-800 px-[15px] py-[7px] group transition-all">
+<summary class="flex cursor-pointer items-center justify-between gap-6 py-3">
+<p class="text-[#111618] dark:text-white text-sm font-medium leading-normal">Is financial aid available for online students?</p>
+<span class="material-symbols-outlined text-[#111618] dark:text-white group-open:rotate-180 transition-transform">keyboard_arrow_down</span>
+</summary>
+<p class="text-[#617c89] dark:text-slate-400 text-sm font-normal leading-relaxed pb-3 pt-1 pl-1">
+                                Absolutely. Financial aid and scholarship opportunities are available for both online and on-campus degree programs.
+                            </p>
+</details>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="mt-auto border-t border-[#f0f3f4] dark:border-slate-800 bg-white dark:bg-slate-900 py-12">
+<div class="max-w-[960px] mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<div class="flex items-center justify-center md:justify-start gap-2 text-[#111618] dark:text-white mb-2">
+<span class="material-symbols-outlined text-primary">school</span>
+<span class="font-bold text-lg">School Portal</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Not sure which to choose? <a class="text-primary hover:underline" href="#">Contact our admissions office.</a></p>
+</div>
+<div class="flex gap-6 text-sm font-medium text-[#111618] dark:text-slate-300">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Contact Admissions</a>
+<a class="hover:text-primary transition-colors" href="#">Help Center</a>
+</div>
+<div class="flex gap-4 text-slate-400">
+<a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

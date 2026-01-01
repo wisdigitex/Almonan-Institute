@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Portal Home Page</title>
+<!-- Google Fonts: Lexend -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111618] dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Announcement Banner -->
+<div class="bg-primary px-4 py-2 text-center text-white text-sm font-medium">
+<span class="material-symbols-outlined align-middle text-[18px] mr-1">notifications_active</span>
+            Exam schedules for Fall Semester 2024 have been released. <a class="underline hover:text-white/80" href="#">View Schedule</a>
+</div>
+<!-- Sticky Navbar -->
+<header class="sticky top-0 z-50 w-full bg-white/95 dark:bg-[#111618]/95 backdrop-blur-sm border-b border-[#f0f3f4] dark:border-[#2a343a]">
+<div class="flex items-center justify-between whitespace-nowrap px-4 lg:px-10 py-3 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Almonan Institute</h2>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111618] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="program.html">Programs</a>
+<a class="text-[#111618] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-[#111618] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="support.html">Support</a>
+</div>
+<div class="flex gap-2"> 
+<a href="login.html">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold tracking-[0.015em]">
+<span class="truncate">Login</span>
+</button>
+</a>
+<a href="registration.html">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-[#f0f3f4] dark:bg-[#2a343a] hover:bg-[#e0e3e4] dark:hover:bg-[#3b464d] transition-colors text-[#111618] dark:text-white text-sm font-bold tracking-[0.015em]">
+<span class="truncate">Register</span>
+</button>
+</a>
+</div>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden flex items-center">
+<button class="text-[#111618] dark:text-white p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="flex flex-col items-center justify-center py-5 px-4 lg:px-40">
+<div class="flex flex-col max-w-[1100px] w-full @container">
+<div class="flex flex-col gap-6 py-10 @[480px]:gap-8 @[864px]:flex-row-reverse items-center">
+<div class="w-full @[480px]:h-auto @[864px]:w-1/2 aspect-video rounded-xl bg-cover bg-center shadow-lg transform transition-transform hover:scale-[1.01]" data-alt="Diverse group of university students studying together on a sunny campus lawn" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATlkmLsfmprlSlOl9659UivydFaNsHXBgcC2cK18Rs1m9Ysg99jPpj9bbD2oadUs2nNova2RLLU73o1BspOPJrbYPk1923e2R9bMvxdKcdKFHNpumTCrILssFIAKgd5Zbx71djJkhMc2X97RC5cpMRya2y4fkQ6sUurvlcDgF8U5s3wTkpjr2W1-1_ADF456JhfPdNZdF-1bNY2M1fIeNMhhGHQTRaTPo6qCX__FeEjF__9tKeOTHY9Ukl92kdgXOmh6wAA7a6lPVc");'>
+</div>
+<div class="flex flex-col gap-6 @[480px]:gap-8 @[864px]:w-1/2 @[864px]:pr-10">
+<div class="flex flex-col gap-4 text-left">
+<h1 class="text-[#111618] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl lg:text-6xl">
+                                    Your Gateway to Learning, Anywhere
+                                </h1>
+<h2 class="text-[#617c89] dark:text-gray-300 text-base font-normal leading-relaxed @[480px]:text-lg">
+                                    Manage your classes, track your progress, and connect with peers whether you are on-campus or joining remotely.
+                                </h2>
+</div>
+<div class="flex flex-wrap gap-3">
+<a href="login.html">
+<button class="flex items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-primary/90 text-white text-base font-bold shadow-md shadow-primary/20 transition-all">
+<span class="truncate">Log In to Portal</span>
+</button>
+</a>
+<a href="registration.html">
+    <button class="flex items-center justify-center rounded-lg h-12 px-6 bg-white dark:bg-[#2a343a] border border-[#dbe2e6] dark:border-transparent hover:bg-gray-50 dark:hover:bg-[#3b464d] text-[#111618] dark:text-white text-base font-bold transition-all">
+    <span class="truncate">New Student Registration</span>
+    </button>
+</a>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<div class="flex -space-x-3">
+<img class="w-8 h-8 rounded-full border-2 border-white dark:border-[#101c22]" data-alt="Student portrait 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC31T6M1R3ESKCaKL6GeNOCOL0n33ZKjIhSAAgT-R5syA6gOTGfeV65hZeGs2XVlh__XSt1Jxh3NhBQiI8rM9v9X_XNh-6RbJf8VhTdX4BPt8pijwGyV1jjxDY6t-KTjQ4Yhoms2F-6pTiuu82Fcfo0Lnm4noBvO8flJSwTLUfogBbepwSdz_sgkZcfngzS4apQ57WVDtfcQCA8Ol2dEAZ0wKVJ6XL7zcTnFli01BXG_-Bv-_z7DXQsgeRpIABOrkhmZoiy7XzEQb7A"/>
+<img class="w-8 h-8 rounded-full border-2 border-white dark:border-[#101c22]" data-alt="Student portrait 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTA0QZbjLRTrsSoeyxZZA64zmQlunQVOklRDWOQw6iUQkHV2IXfSJ22dj9n3w_AEJhtdo9SqWzH_vBZmWVk9M033AzIJIp1FbImmIZ40DNroUbLKXvLFAJ2tcDY8jbmvbdVbMdhcXWeQuCZzOiks2qeiTAlTfcFOdPEw3kH3E5tk8T0vkUntxd3qPCasCjBEjBAw4DoUn6GwzkblclG9M65wAbHYhbN9lpfpD-M4u_aF812SWHsJd6y74k8g_7WUJoAFxbyQZOUBzd"/>
+<img class="w-8 h-8 rounded-full border-2 border-white dark:border-[#101c22]" data-alt="Student portrait 3" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3q0KYdb0XyzTyD7m_nax7bz5gb7_G0at-18WZRYYFv4kwHHL98sh5btSj0MzoUMadPQl6-2iftpZBNFP3inOaI6x4wGfQ69K_Mu01qtrebc2xm2VeWdnmwab8AhO2XWoqyvsQlrchcyXT345FLrnpyZfOD-6LlnddzEx0eILnfNlS6rSpDBvka9jVw6RUJWYCOBduHU7TJe7RjHqmZJJ5Nq85Ii-y8K-ywff0kNmB8Gc7QH4nLQi7_-Ynk-rKzvgnaSE7VZQAvM3w"/>
+</div>
+<p class="text-sm text-[#617c89] dark:text-gray-400">Join 15,000+ students today</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Campus Selection Section -->
+<section class="py-12 px-4 lg:px-40 bg-white dark:bg-[#162127]">
+<div class="max-w-[1100px] mx-auto w-full @container">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-[#111618] dark:text-white tracking-tight text-3xl font-bold leading-tight @[480px]:text-4xl">
+                                Choose Your Campus Experience
+                            </h2>
+<p class="text-[#617c89] dark:text-gray-300 text-base font-normal max-w-[720px]">
+                                Access the tools designed specifically for your learning environment.
+                            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Online Campus Card -->
+<div class="group flex gap-5 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-background-light dark:bg-[#1c282f] p-8 flex-col hover:border-primary/50 transition-all hover:shadow-lg">
+<div class="size-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">laptop_chromebook</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#111618] dark:text-white text-xl font-bold">Online Campus</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm leading-relaxed">
+                                        Access virtual classrooms, digital library resources, and remote support services tailored for distance learners.
+                                    </p>
+</div>
+<div class="mt-auto pt-4">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                                        Go to Online Portal <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- On-Campus Card -->
+<div class="group flex gap-5 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-background-light dark:bg-[#1c282f] p-8 flex-col hover:border-primary/50 transition-all hover:shadow-lg">
+<div class="size-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[28px]">domain</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-[#111618] dark:text-white text-xl font-bold">On-Campus</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm leading-relaxed">
+                                        View interactive campus maps, room schedules, facility bookings, and on-site event calendars.
+                                    </p>
+</div>
+<div class="mt-auto pt-4">
+<a class="text-primary font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                                        Go to Campus Portal <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Grid -->
+<section class="py-16 px-4 lg:px-40">
+<div class="max-w-[1100px] mx-auto w-full">
+<div class="flex flex-col gap-10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 border-b border-[#f0f3f4] dark:border-[#2a343a] pb-6">
+<div class="flex flex-col gap-3 max-w-[600px]">
+<h2 class="text-[#111618] dark:text-white text-3xl font-bold leading-tight tracking-tight">
+                                    Everything You Need to Succeed
+                                </h2>
+<p class="text-[#617c89] dark:text-gray-300 text-base">
+                                    Key features available in your unified student dashboard.
+                                </p>
+</div>
+<button class="hidden md:flex items-center justify-center rounded-lg h-10 px-4 bg-[#f0f3f4] dark:bg-[#2a343a] hover:bg-[#e0e3e4] dark:hover:bg-[#3b464d] text-[#111618] dark:text-white text-sm font-bold transition-colors">
+                                View Full Feature List
+                            </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Feature 1 -->
+<div class="flex flex-col gap-4 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-white dark:bg-[#1c282f] p-5 hover:-translate-y-1 transition-transform duration-300">
+<div class="text-primary size-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center">
+<span class="material-symbols-outlined">videocam</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111618] dark:text-white text-base font-bold">Live Classes</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm">Join sessions instantly.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col gap-4 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-white dark:bg-[#1c282f] p-5 hover:-translate-y-1 transition-transform duration-300">
+<div class="text-primary size-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111618] dark:text-white text-base font-bold">Gradebook</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm">Track academic progress.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col gap-4 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-white dark:bg-[#1c282f] p-5 hover:-translate-y-1 transition-transform duration-300">
+<div class="text-primary size-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111618] dark:text-white text-base font-bold">Digital Library</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm">Access books &amp; journals.</p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col gap-4 rounded-xl border border-[#dbe2e6] dark:border-[#2a343a] bg-white dark:bg-[#1c282f] p-5 hover:-translate-y-1 transition-transform duration-300">
+<div class="text-primary size-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 flex items-center justify-center">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111618] dark:text-white text-base font-bold">Events Calendar</h3>
+<p class="text-[#617c89] dark:text-gray-400 text-sm">Stay updated with activities.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Section -->
+<section class="py-12 px-4 lg:px-40 bg-gradient-to-b from-transparent to-white dark:to-[#162127]">
+<div class="max-w-[1100px] mx-auto w-full">
+<h2 class="text-[#111618] dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] pb-8">Student Success Stories</h2>
+<div class="relative rounded-2xl bg-primary text-white overflow-hidden">
+<div class="absolute top-0 right-0 p-10 opacity-10">
+<span class="material-symbols-outlined text-[200px] leading-none">format_quote</span>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row gap-8 p-8 md:p-12 items-center">
+<div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-full border-4 border-white/20 bg-cover bg-center" data-alt="Close up portrait of a smiling female student with glasses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCl3jyEVoj1retQMHqgs2ud86sVjnfPvHglWSXcdlk0vX89puDN6lmGBi5YjdTti2nxW1fbU21dCF528QKBFYG1OnKZWKDbQl-LW777RbA6R7k4C7dAidC-VQKcax7TTtQ1s4PnW_-o5QY41z9SpmmQrp-9qKHrqhzisGmiZqqgGkIpoJoRMo10CAx0v9d9kequynznxDHSFQ9qS-0BvAI_x8BD4LZqUGodqX0FVtFm7aQD2hQvJONal06sdMzB1lqMToXvYeqrkab8");'>
+</div>
+<div class="flex flex-col gap-4 text-center md:text-left">
+<p class="text-lg md:text-xl font-medium leading-relaxed italic opacity-95">
+                                    "The new student portal has completely changed how I manage my coursework. Being able to switch between my online seminar links and on-campus lab schedules in one place is a lifesaver."
+                                </p>
+<div>
+<div class="font-bold text-lg">Sarah Jenkins</div>
+<div class="text-blue-100 text-sm">Computer Science, Class of '25</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-[#f0f3f4] dark:border-[#2a343a] bg-white dark:bg-[#111618] pt-12 pb-8 px-4 lg:px-40">
+<div class="max-w-[1100px] mx-auto flex flex-col gap-10">
+<div class="flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2 text-[#111618] dark:text-white">
+<span class="material-symbols-outlined text-primary text-2xl">school</span>
+<span class="font-bold text-lg">EduPortal</span>
+</div>
+<p class="text-[#617c89] dark:text-gray-400 text-sm leading-normal">
+                            Empowering students with accessible education tools, fostering community, and driving academic success for everyone, everywhere.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Resources</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Library</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Career Center</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">IT Support</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Quick Links</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Academic Calendar</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Course Catalog</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Student Handbook</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Contact</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">support@eduportal.edu</a>
+<div class="flex gap-3 mt-1">
+<a class="text-[#617c89] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">thumb_up</span></a>
+<a class="text-[#617c89] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">photo_camera</span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-[#f0f3f4] dark:border-[#2a343a] pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="text-[#9aaeb8] dark:text-gray-500 text-xs">© 2024 EduPortal University. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-[#9aaeb8] dark:text-gray-500 text-xs hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-[#9aaeb8] dark:text-gray-500 text-xs hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

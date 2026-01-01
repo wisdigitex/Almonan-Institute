@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Page</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111618] dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="bg-primary px-4 py-2 text-center text-white text-sm font-medium">
+<span class="material-symbols-outlined align-middle text-[18px] mr-1">notifications_active</span>
+            Fall Semester enrollment is now open. <a class="underline hover:text-white/80" href="#">Learn More</a>
+</div>
+<header class="sticky top-0 z-50 w-full bg-white/95 dark:bg-[#111618]/95 backdrop-blur-sm border-b border-[#f0f3f4] dark:border-[#2a343a]">
+<div class="flex items-center justify-between whitespace-nowrap px-4 lg:px-10 py-3 max-w-[1440px] mx-auto">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[32px]">school</span>
+</div><a href="index.html">
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Almonan Institute</h2>
+</a>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111618] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="program.html">Programs</a>
+<a class="text-primary font-bold text-sm hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-[#111618] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="support.html">Support</a>
+</div>
+<div class="flex gap-2">
+<a href="login.html">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold tracking-[0.015em]">
+<span class="truncate">Login</span>
+</button>
+</a>
+<a href="registration.html">
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-6 bg-[#f0f3f4] dark:bg-[#2a343a] hover:bg-[#e0e3e4] dark:hover:bg-[#3b464d] transition-colors text-[#111618] dark:text-white text-sm font-bold tracking-[0.015em]">
+<span class="truncate">Register</span>
+</button>
+</a>
+</div>
+</div>
+<div class="md:hidden flex items-center">
+<button class="text-[#111618] dark:text-white p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative bg-[#f6f7f8] dark:bg-[#101c22] pt-20 pb-24 px-4 lg:px-40 overflow-hidden">
+<div class="max-w-[800px] mx-auto text-center flex flex-col gap-6 relative z-10">
+<div class="inline-flex items-center justify-center self-center px-4 py-1.5 rounded-full bg-blue-100 dark:bg-blue-900/30 text-primary font-bold text-sm uppercase tracking-wider mb-2">
+                Who We Are
+            </div>
+<h1 class="text-[#111618] dark:text-white text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-[-0.033em]">
+                Shaping the Future of Education
+            </h1>
+<p class="text-[#617c89] dark:text-gray-300 text-lg md:text-xl leading-relaxed">
+                EduPortal is committed to bridging the gap between traditional campus life and the flexibility of online learning. We believe education should be accessible, inclusive, and innovative.
+            </p>
+</div>
+</section>
+<section class="py-16 px-4 lg:px-40 bg-white dark:bg-[#162127]">
+<div class="max-w-[1100px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group p-10 rounded-2xl bg-[#f6f7f8] dark:bg-[#1c282f] border border-[#e2e8f0] dark:border-[#2a343a] hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="size-14 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">flag</span>
+</div>
+<h3 class="text-[#111618] dark:text-white text-2xl font-bold mb-4">Our Mission</h3>
+<p class="text-[#617c89] dark:text-gray-400 leading-relaxed text-base">
+                    To empower diverse learners by providing a seamless, integrated educational ecosystem that combines the best of on-campus resources with cutting-edge digital tools, fostering a community of lifelong achievers.
+                </p>
+</div>
+<div class="group p-10 rounded-2xl bg-[#f6f7f8] dark:bg-[#1c282f] border border-[#e2e8f0] dark:border-[#2a343a] hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="size-14 rounded-xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">visibility</span>
+</div>
+<h3 class="text-[#111618] dark:text-white text-2xl font-bold mb-4">Our Vision</h3>
+<p class="text-[#617c89] dark:text-gray-400 leading-relaxed text-base">
+                    To be the global benchmark for hybrid education models, recognized for academic excellence, technological innovation, and creating accessible pathways to success for students everywhere.
+                </p>
+</div>
+</div>
+</section>
+<section class="py-16 px-4 lg:px-40">
+<div class="max-w-[1100px] mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+<div class="w-full lg:w-1/2">
+<div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATlkmLsfmprlSlOl9659UivydFaNsHXBgcC2cK18Rs1m9Ysg99jPpj9bbD2oadUs2nNova2RLLU73o1BspOPJrbYPk1923e2R9bMvxdKcdKFHNpumTCrILssFIAKgd5Zbx71djJkhMc2X97RC5cpMRya2y4fkQ6sUurvlcDgF8U5s3wTkpjr2W1-1_ADF456JhfPdNZdF-1bNY2M1fIeNMhhGHQTRaTPo6qCX__FeEjF__9tKeOTHY9Ukl92kdgXOmh6wAA7a6lPVc");'></div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 flex flex-col gap-6">
+<h2 class="text-[#111618] dark:text-white text-3xl font-bold leading-tight">A Legacy of Innovation</h2>
+<div class="space-y-4 text-[#617c89] dark:text-gray-300">
+<p>Founded in 2005, EduPortal started as a small initiative to digitize library records. Recognizing the immense potential of technology in education, we rapidly expanded our scope to include online coursework and virtual collaboration tools.</p>
+<p>Today, we serve over 15,000 students across 30+ countries. Our platform has evolved into a comprehensive ecosystem that supports both the vibrant life of our physical campus and the flexible needs of our global online community.</p>
+</div>
+<div class="pt-6 grid grid-cols-2 gap-y-8 gap-x-6 border-t border-[#f0f3f4] dark:border-[#2a343a]">
+<div>
+<span class="block text-4xl font-black text-primary">15k+</span>
+<span class="text-sm font-medium text-[#617c89] dark:text-gray-400">Active Students</span>
+</div>
+<div>
+<span class="block text-4xl font-black text-primary">98%</span>
+<span class="text-sm font-medium text-[#617c89] dark:text-gray-400">Career Placement</span>
+</div>
+<div>
+<span class="block text-4xl font-black text-primary">200+</span>
+<span class="text-sm font-medium text-[#617c89] dark:text-gray-400">Expert Faculty</span>
+</div>
+<div>
+<span class="block text-4xl font-black text-primary">50+</span>
+<span class="text-sm font-medium text-[#617c89] dark:text-gray-400">Programs</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 lg:px-40 bg-background-light dark:bg-[#101c22]">
+<div class="max-w-[1100px] mx-auto text-center mb-16">
+<h2 class="text-[#111618] dark:text-white text-3xl font-bold mb-4">Our Core Values</h2>
+<p class="text-[#617c89] dark:text-gray-400 max-w-xl mx-auto">The principles that guide our interactions, curriculum, and decisions every day.</p>
+</div>
+<div class="max-w-[1100px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-white dark:bg-[#1c282f] p-6 rounded-xl border border-gray-100 dark:border-[#2a343a] shadow-sm hover:shadow-md transition-shadow text-center">
+<div class="mx-auto size-12 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white mb-2 text-lg">Integrity</h4>
+<p class="text-sm text-[#617c89] dark:text-gray-400 leading-normal">We uphold the highest standards of honesty and ethics in all we do.</p>
+</div>
+<div class="bg-white dark:bg-[#1c282f] p-6 rounded-xl border border-gray-100 dark:border-[#2a343a] shadow-sm hover:shadow-md transition-shadow text-center">
+<div class="mx-auto size-12 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white mb-2 text-lg">Innovation</h4>
+<p class="text-sm text-[#617c89] dark:text-gray-400 leading-normal">We constantly seek new ways to improve learning and delivery.</p>
+</div>
+<div class="bg-white dark:bg-[#1c282f] p-6 rounded-xl border border-gray-100 dark:border-[#2a343a] shadow-sm hover:shadow-md transition-shadow text-center">
+<div class="mx-auto size-12 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">diversity_3</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white mb-2 text-lg">Community</h4>
+<p class="text-sm text-[#617c89] dark:text-gray-400 leading-normal">We foster a supportive environment for students and faculty alike.</p>
+</div>
+<div class="bg-white dark:bg-[#1c282f] p-6 rounded-xl border border-gray-100 dark:border-[#2a343a] shadow-sm hover:shadow-md transition-shadow text-center">
+<div class="mx-auto size-12 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">school</span>
+</div>
+<h4 class="font-bold text-[#111618] dark:text-white mb-2 text-lg">Excellence</h4>
+<p class="text-sm text-[#617c89] dark:text-gray-400 leading-normal">We strive for the highest quality in academic and administrative services.</p>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 lg:px-40 bg-white dark:bg-[#162127]">
+<div class="max-w-[1100px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12 border-b border-[#f0f3f4] dark:border-[#2a343a] pb-6">
+<div>
+<h2 class="text-[#111618] dark:text-white text-3xl font-bold mb-2">Meet Our Leadership</h2>
+<p class="text-[#617c89] dark:text-gray-400">The dedicated team driving our vision forward.</p>
+</div>
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                    View All Staff <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center group">
+<div class="w-32 h-32 rounded-full bg-cover bg-center mb-5 border-4 border-[#f0f3f4] dark:border-[#2a343a] group-hover:border-primary transition-colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCl3jyEVoj1retQMHqgs2ud86sVjnfPvHglWSXcdlk0vX89puDN6lmGBi5YjdTti2nxW1fbU21dCF528QKBFYG1OnKZWKDbQl-LW777RbA6R7k4C7dAidC-VQKcax7TTtQ1s4PnW_-o5QY41z9SpmmQrp-9qKHrqhzisGmiZqqgGkIpoJoRMo10CAx0v9d9kequynznxDHSFQ9qS-0BvAI_x8BD4LZqUGodqX0FVtFm7aQD2hQvJONal06sdMzB1lqMToXvYeqrkab8");'></div>
+<h3 class="font-bold text-[#111618] dark:text-white text-xl">Dr. Sarah Jenkins</h3>
+<p class="text-primary text-sm font-bold uppercase tracking-wide mb-2 mt-1">Dean of Academics</p>
+<p class="text-[#617c89] dark:text-gray-400 text-sm px-2">Leading curriculum development and academic strategy.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-32 h-32 rounded-full bg-cover bg-center mb-5 border-4 border-[#f0f3f4] dark:border-[#2a343a] group-hover:border-primary transition-colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC31T6M1R3ESKCaKL6GeNOCOL0n33ZKjIhSAAgT-R5syA6gOTGfeV65hZeGs2XVlh__XSt1Jxh3NhBQiI8rM9v9X_XNh-6RbJf8VhTdX4BPt8pijwGyV1jjxDY6t-KTjQ4Yhoms2F-6pTiuu82Fcfo0Lnm4noBvO8flJSwTLUfogBbepwSdz_sgkZcfngzS4apQ57WVDtfcQCA8Ol2dEAZ0wKVJ6XL7zcTnFli01BXG_-Bv-_z7DXQsgeRpIABOrkhmZoiy7XzEQb7A");'></div>
+<h3 class="font-bold text-[#111618] dark:text-white text-xl">Michael Chen</h3>
+<p class="text-primary text-sm font-bold uppercase tracking-wide mb-2 mt-1">Dir. of Student Life</p>
+<p class="text-[#617c89] dark:text-gray-400 text-sm px-2">Ensuring a vibrant and inclusive campus culture.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-32 h-32 rounded-full bg-cover bg-center mb-5 border-4 border-[#f0f3f4] dark:border-[#2a343a] group-hover:border-primary transition-colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTA0QZbjLRTrsSoeyxZZA64zmQlunQVOklRDWOQw6iUQkHV2IXfSJ22dj9n3w_AEJhtdo9SqWzH_vBZmWVk9M033AzIJIp1FbImmIZ40DNroUbLKXvLFAJ2tcDY8jbmvbdVbMdhcXWeQuCZzOiks2qeiTAlTfcFOdPEw3kH3E5tk8T0vkUntxd3qPCasCjBEjBAw4DoUn6GwzkblclG9M65wAbHYhbN9lpfpD-M4u_aF812SWHsJd6y74k8g_7WUJoAFxbyQZOUBzd");'></div>
+<h3 class="font-bold text-[#111618] dark:text-white text-xl">Elena Rodriguez</h3>
+<p class="text-primary text-sm font-bold uppercase tracking-wide mb-2 mt-1">Head of Online Learning</p>
+<p class="text-[#617c89] dark:text-gray-400 text-sm px-2">Innovating the digital classroom experience.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-32 h-32 rounded-full bg-cover bg-center mb-5 border-4 border-[#f0f3f4] dark:border-[#2a343a] group-hover:border-primary transition-colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD3q0KYdb0XyzTyD7m_nax7bz5gb7_G0at-18WZRYYFv4kwHHL98sh5btSj0MzoUMadPQl6-2iftpZBNFP3inOaI6x4wGfQ69K_Mu01qtrebc2xm2VeWdnmwab8AhO2XWoqyvsQlrchcyXT345FLrnpyZfOD-6LlnddzEx0eILnfNlS6rSpDBvka9jVw6RUJWYCOBduHU7TJe7RjHqmZJJ5Nq85Ii-y8K-ywff0kNmB8Gc7QH4nLQi7_-Ynk-rKzvgnaSE7VZQAvM3w");'></div>
+<h3 class="font-bold text-[#111618] dark:text-white text-xl">David Kim</h3>
+<p class="text-primary text-sm font-bold uppercase tracking-wide mb-2 mt-1">Admissions Lead</p>
+<p class="text-[#617c89] dark:text-gray-400 text-sm px-2">Guiding new students through their enrollment journey.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 lg:px-40 bg-gradient-to-r from-[#13a4ec] to-[#0d7ab0]">
+<div class="max-w-[800px] mx-auto text-center text-white">
+<h2 class="text-3xl font-bold mb-6">Ready to Join Our Community?</h2>
+<p class="text-white/90 text-lg mb-10 max-w-2xl mx-auto">Take the next step in your educational journey with EduPortal. Apply today or contact our support team for more information.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-white text-primary px-8 py-3.5 rounded-lg font-bold hover:bg-gray-100 transition-colors shadow-lg">Apply Now</button>
+<button class="bg-transparent border-2 border-white text-white px-8 py-3.5 rounded-lg font-bold hover:bg-white/10 transition-colors">Contact Us</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-[#f0f3f4] dark:border-[#2a343a] bg-white dark:bg-[#111618] pt-12 pb-8 px-4 lg:px-40">
+<div class="max-w-[1100px] mx-auto flex flex-col gap-10">
+<div class="flex flex-col md:flex-row justify-between gap-10">
+<div class="flex flex-col gap-4 max-w-sm">
+<div class="flex items-center gap-2 text-[#111618] dark:text-white">
+<span class="material-symbols-outlined text-primary text-2xl">school</span>
+<span class="font-bold text-lg">EduPortal</span>
+</div>
+<p class="text-[#617c89] dark:text-gray-400 text-sm leading-normal">
+                            Empowering students with accessible education tools, fostering community, and driving academic success for everyone, everywhere.
+                        </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Resources</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Library</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Career Center</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">IT Support</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Quick Links</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Academic Calendar</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Course Catalog</a>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">Student Handbook</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-bold text-[#111618] dark:text-white text-sm uppercase tracking-wider">Contact</h4>
+<a class="text-[#617c89] dark:text-gray-400 text-sm hover:text-primary transition-colors" href="#">support@eduportal.edu</a>
+<div class="flex gap-3 mt-1">
+<a class="text-[#617c89] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">thumb_up</span></a>
+<a class="text-[#617c89] dark:text-gray-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">photo_camera</span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-[#f0f3f4] dark:border-[#2a343a] pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="text-[#9aaeb8] dark:text-gray-500 text-xs">© 2024 EduPortal University. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-[#9aaeb8] dark:text-gray-500 text-xs hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-[#9aaeb8] dark:text-gray-500 text-xs hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

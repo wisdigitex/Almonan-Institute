@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Bookstore</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111618] dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 bg-white dark:bg-[#111618] px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_543)">
+<path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M7.24189 26.4066C7.31369 26.4411 7.64204 26.5637 8.52504 26.3738C9.59462 26.1438 11.0343 25.5311 12.7183 24.4963C14.7583 23.2426 17.0256 21.4503 19.238 19.238C21.4503 17.0256 23.2426 14.7583 24.4963 12.7183C25.5311 11.0343 26.1438 9.59463 26.3738 8.52504C26.5637 7.64204 26.4411 7.31369 26.4066 7.24189C26.345 7.21246 26.143 7.14535 25.6664 7.1918C24.9745 7.25925 23.9954 7.5498 22.7699 8.14278C20.3369 9.32007 17.3369 11.4915 14.4142 14.4142C11.4915 17.3369 9.32007 20.3369 8.14278 22.7699C7.5498 23.9954 7.25925 24.9745 7.1918 25.6664C7.14534 26.143 7.21246 26.345 7.24189 26.4066ZM29.9001 10.7285C29.4519 12.0322 28.7617 13.4172 27.9042 14.8126C26.465 17.1544 24.4686 19.6641 22.0664 22.0664C19.6641 24.4686 17.1544 26.465 14.8126 27.9042C13.4172 28.7617 12.0322 29.4519 10.7285 29.9001L21.5754 40.747C21.6001 40.7606 21.8995 40.931 22.8729 40.7217C23.9424 40.4916 25.3821 39.879 27.0661 38.8441C29.1062 37.5904 31.3734 35.7982 33.5858 33.5858C35.7982 31.3734 37.5904 29.1062 38.8441 27.0661C39.879 25.3821 40.4916 23.9425 40.7216 22.8729C40.931 21.8995 40.7606 21.6001 40.747 21.5754L29.9001 10.7285ZM29.2403 4.41187L43.5881 18.7597C44.9757 20.1473 44.9743 22.1235 44.6322 23.7139C44.2714 25.3919 43.4158 27.2666 42.252 29.1604C40.8128 31.5022 38.8165 34.012 36.4142 36.4142C34.012 38.8165 31.5022 40.8128 29.1604 42.252C27.2666 43.4158 25.3919 44.2714 23.7139 44.6322C22.1235 44.9743 20.1473 44.9757 18.7597 43.5881L4.41187 29.2403C3.29027 28.1187 3.08209 26.5973 3.21067 25.2783C3.34099 23.9415 3.8369 22.4852 4.54214 21.0277C5.96129 18.0948 8.43335 14.7382 11.5858 11.5858C14.7382 8.43335 18.0948 5.9613 21.0277 4.54214C22.4852 3.8369 23.9415 3.34099 25.2783 3.21067C26.5973 3.08209 28.1187 3.29028 29.2403 4.41187Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_543"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-[#111618] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<nav class="hidden md:flex gap-6 text-sm font-medium text-[#617c89] dark:text-gray-400">
+<a class="hover:text-primary transition-colors" href="#">My Courses</a>
+<a class="hover:text-primary transition-colors" href="#">Schedule</a>
+<a class="text-primary font-bold" href="#">Bookstore</a>
+<a class="hover:text-primary transition-colors" href="#">Library</a>
+</nav>
+<div class="h-6 w-px bg-gray-200 dark:bg-gray-700 mx-2 hidden md:block"></div>
+<button class="relative flex cursor-pointer items-center justify-center rounded-lg h-10 w-10 bg-[#f0f3f4] dark:bg-gray-800 text-[#111618] dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary text-[10px] font-bold text-white">2</span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 border-2 border-white dark:border-gray-800 shadow-sm cursor-pointer" data-alt="Student profile picture showing a smiling young person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMjwuMx-TEF6mx0H3ZckEGpS1bHDYUYqJ6zNdJc2uuG35IWtiUzildToBCErJlMeNulHjUmveIFaa6OGrk-q44564CdyufDdqh3UQ8y_-JwQDShlNxGhc2D8Fl9CdZM-ocxkYR-RW9bNkM64qHUHtkY8EVQPMaj6JFZy8ARriwkQgd3Jif7zVjayZ5bRfEHgtUZ-J8vLxXBA_5UB88LWC23kFT06Ojy4rN6GArHRRkM5YCjPeJjVP_xWrgC1dL0y6qxvTBjVXHGADc");'></div>
+</div>
+</header>
+<div class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5 px-4 md:px-10 lg:px-40">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<!-- Page Heading & Breadcrumb -->
+<div class="flex flex-col gap-1 p-4">
+<div class="flex gap-2 text-sm text-[#617c89] dark:text-gray-400 mb-2">
+<span>Portal</span>
+<span>/</span>
+<span class="text-primary font-medium">Bookstore</span>
+</div>
+<h1 class="text-[#111618] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Student Bookstore</h1>
+<p class="text-[#617c89] dark:text-gray-400 text-base font-normal leading-normal max-w-2xl">Browse textbooks, supplies, and digital course materials. Required materials for your enrolled courses are highlighted.</p>
+</div>
+<!-- Hero / Banner Section -->
+<div class="@container mb-8">
+<div class="flex flex-col gap-6 px-4 py-8 md:flex-row bg-[#13a4ec]/10 dark:bg-[#13a4ec]/5 rounded-2xl overflow-hidden relative">
+<!-- Decorative background shape -->
+<div class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="w-full md:w-1/3 aspect-video md:aspect-auto md:h-64 bg-center bg-no-repeat bg-cover rounded-xl shadow-lg" data-alt="Stack of textbooks and a tablet on a wooden desk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFi3MS6alfLGh6JPGJ7hDjZxjDgQ8bi3PnE9Oehg-hfc1M-FlS1PAFPsZxMLcGXCkByTPqNBhrIrrAOKwZs0KkiU8RvqouzAGEEceiP5EbsJK2aYx4a1DcrdYZOPz6eaQX_Gd9WIphKCYYmgpm2d3rDjZVoTGC8ODwEWBqJsOG2sEM6-lpjJHPMTkfAIdD-vrCmZTaT6o_m-C0SqYnkuj-yK_0b4mimw8CV5IfYh9ZmyLDu_0H2Er6HLUoGZEs_9r3OUCmho3gnW4F");'></div>
+<div class="flex flex-col justify-center gap-4 md:w-2/3 z-10">
+<div class="flex flex-col gap-2 text-left">
+<span class="px-3 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold w-fit uppercase tracking-wider">Fall Semester 2023</span>
+<h2 class="text-[#111618] dark:text-white text-3xl font-bold leading-tight md:text-4xl">
+                                        Required Reading Lists are Ready
+                                    </h2>
+<p class="text-[#617c89] dark:text-gray-300 text-sm md:text-base max-w-lg">
+                                        Get your digital copies instantly and save on shipping. Bundle your core textbooks to save up to 20%.
+                                    </p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold shadow-md shadow-primary/20">
+<span>Shop My Courses</span>
+</button>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-white dark:bg-gray-800 text-[#111618] dark:text-white border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors text-sm font-bold">
+<span>View Bundles</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Search and Filter Bar -->
+<div class="sticky top-[72px] z-40 bg-background-light dark:bg-background-dark py-4 px-4 -mx-4 shadow-sm md:mx-0 md:px-0 md:static md:bg-transparent md:shadow-none mb-6">
+<div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+<!-- Search -->
+<div class="w-full md:w-1/2 lg:w-1/3">
+<label class="flex w-full items-center rounded-lg h-12 bg-white dark:bg-[#1c2a33] border border-gray-200 dark:border-gray-700 focus-within:ring-2 focus-within:ring-primary focus-within:border-primary overflow-hidden shadow-sm transition-all">
+<div class="text-[#617c89] flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-[#111618] dark:text-white placeholder:text-[#617c89] focus:ring-0 h-full text-base font-normal leading-normal" placeholder="Search by title, ISBN, or author"/>
+</label>
+</div>
+<!-- Filters -->
+<div class="flex gap-2 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 scrollbar-hide">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#1c2a33] border border-gray-200 dark:border-gray-700 pl-4 pr-3 hover:border-primary transition-colors shadow-sm group">
+<span class="text-[#111618] dark:text-white text-sm font-medium">Format: All</span>
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary transition-colors text-sm">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#1c2a33] border border-gray-200 dark:border-gray-700 pl-4 pr-3 hover:border-primary transition-colors shadow-sm group">
+<span class="text-[#111618] dark:text-white text-sm font-medium">Subject</span>
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary transition-colors text-sm">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-[#1c2a33] border border-gray-200 dark:border-gray-700 pl-4 pr-3 hover:border-primary transition-colors shadow-sm group">
+<span class="text-[#111618] dark:text-white text-sm font-medium">Price Range</span>
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary transition-colors text-sm">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Product Grid -->
+<div class="flex-1">
+<h3 class="text-xl font-bold mb-4 text-[#111618] dark:text-white">Featured Textbooks</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<!-- Product Card 1 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 left-2 z-10 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded shadow-sm">NEW</div>
+<div class="absolute top-2 right-2 z-10 bg-white/90 dark:bg-black/70 backdrop-blur-sm text-[#111618] dark:text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">menu_book</span> Physical
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover of Introduction to Psychology textbook showing abstract brain art" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmOKZt13aU5YWiUmgUvDhEt7Ehcj4low8mAgYlT5rXQPeEc4C9FOXxa5HQOai6p5o4K54lkXNUXaxVnRsC_HezeJ5AUI5ZQVD8KdiP1mz8yqNf1XcUrNsPRDaprtcmloH8qm6G0PpD0Q8X7MHq4YsFLgd2aZBNKtjxf9tWwIhcRkjy_p3zJO3SyDAwZJgdCyFcnF_uYdLOKN2hIH4OvPKSpQiKibFb7HMtC1bpKa8PRFhC_GNzH9dWvg6pNE4G5ZPoZREa21-Gq2_L");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Psychology 101</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Introduction to Psychology: 5th Edition</h4>
+<p class="text-sm text-[#617c89] mb-4">Dr. Jane Smith</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$45.00</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 right-2 z-10 bg-blue-100 dark:bg-blue-900/50 backdrop-blur-sm text-primary text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">download</span> eBook
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover of Modern Economics textbook with graph illustrations" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMc4oz4YzCMEgaEySbwxMLHWHtS4d-7SZuJbHYO8ooQMERF8FBGnNLfQPZ4JNEHNgGriBzaz2fvfejGkHIwIE04ul1sKSp5osxlozjUP2FRcxztLEQ6OJs1K3a1Pv9giY_49zQAClbM-lwIC5MJHCS9YzyRHKM9Ih6hunst8_IP5FSB8amhKeSr85N1qmP1Iy0zUTrdJZSxxPdlM1JYXTu272umvEL2ORBbbQqEo8OK8e6W5FGFFYfN_1jYwuV4Z53Tc4UerI72jYu");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Economics 202</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Principles of Macroeconomics</h4>
+<p class="text-sm text-[#617c89] mb-4">Robert J. Barro</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$32.50</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 right-2 z-10 bg-white/90 dark:bg-black/70 backdrop-blur-sm text-[#111618] dark:text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">menu_book</span> Physical
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover of Biology: Life on Earth textbook showing nature photography" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBs3ya5IUvaAZl9stxiSPK_iY7PNIWM3xNlJJImnw8qPe5MhQ0M0chtfSvMsy-ZjS_X8bRWXQNFLP-nwY4V1y-lCd0SUbtXZ1CTCtW7_l6EH_LBME6K7qghxsIIP28qt-k4hSosy2iNBv6DuGimy9gEm-sp-Vvo525QBWbGdjDWwFygHHWeCKs2NjrXssY5Geg9pEu43KM2tyGAyk1caC7P-f9y5ijaNoVJETYote-VCrkttlZJ98N7VvVgs-Uo6tCntUIkPkIA4TbF");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Biology 101</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Biology: Life on Earth with Physiology</h4>
+<p class="text-sm text-[#617c89] mb-4">Audesirk &amp; Byers</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$89.99</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 right-2 z-10 bg-blue-100 dark:bg-blue-900/50 backdrop-blur-sm text-primary text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">download</span> eBook
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover of Calculus textbook showing mathematical curves" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNX0daxfhF410dADdOsu0fC8ZQHbgI-Dsx9CWdQFyvGvxzp-O31msaCqFpBk0_n10sjYjkjyQeZxIDyLEalEJWtvedmQWPmXh0eA7HzD1bnEcO1ke2N7fg629PYKS5fT3sT7MYr9pNZ5h39MbEEfXTZAEfATFSJMnJRamsAmKP37ZGhGce98oCtnAZozd-Va5eFL86TnhBVVyiEdzfSXwgE2NjK1fobyUjC2YU0oeYEWFtYSh5dhzr61QqEDt4etnoWj6TXz4BGt7j");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Mathematics 201</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Calculus: Early Transcendentals</h4>
+<p class="text-sm text-[#617c89] mb-4">James Stewart</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$55.00</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 right-2 z-10 bg-white/90 dark:bg-black/70 backdrop-blur-sm text-[#111618] dark:text-white text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">menu_book</span> Physical
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Set of architectural drawing pens and pencils" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQB0gKGcjNiJeEpgF8oCOUJTc2v0OM72DNxfj5pLKRGtdK-u-Vm3XCPe15F7MXKcJPZL7a394aoyf_cUPZBeQkz7xNme_emJnMHmm0MKA620ypVfWGsPgCASAPwLBGuTWgTA_MHsvSOZIuy050_go-7BTy09baRBJpfBPRE0gvbENvKb78DNikAThMXO56v4ke2NCaI_FxZnoJyK_PNK5iomNdOvRvwrFbvyBga_5fBa5Lul3fxid65EScpKsoBahDhT9JrxfmPR1O");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Architecture 105</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Drafting Kit: Professional Series</h4>
+<p class="text-sm text-[#617c89] mb-4">Rotring</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$120.00</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group flex flex-col bg-white dark:bg-[#1c2a33] rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 hover:shadow-lg hover:border-primary/30 transition-all duration-300">
+<div class="relative aspect-[3/4] bg-gray-100 dark:bg-gray-800 overflow-hidden">
+<div class="absolute top-2 right-2 z-10 bg-blue-100 dark:bg-blue-900/50 backdrop-blur-sm text-primary text-[10px] font-bold px-2 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[12px]">download</span> eBook
+                                        </div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cover of Art History textbook showing classical sculpture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAek3biu3-wHTCoYWgHh2kZnHlkPSH3JAI_pMFO0wSmCXRZ3bdRjoR3fQiuO8EvdC7o0cFseJSfGDMcXVkwdW-rgwV0sHoU8mFQC1ajKqHkjsjxCyWL1BZBeme6wyw52Cot8vFLpJp-xeNVweRlfQWndbAObVMo5a7NqNm8c97Af_KO1K3U2JmIcA98F2fLtbYc3-iVTqZIgJmulMdBkeOtrvU1NXBaR9PXp7lQTwV_P8E8qsCHYX-uvM7-TFTgGtDgOsGBdsptW6xo");'></div>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<p class="text-xs text-[#617c89] mb-1">Art History 300</p>
+<h4 class="text-[#111618] dark:text-white font-bold text-base leading-snug mb-1 line-clamp-2">Gardner's Art through the Ages</h4>
+<p class="text-sm text-[#617c89] mb-4">Kleiner</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-lg font-black text-primary">$65.00</span>
+<button class="bg-[#f0f3f4] dark:bg-gray-700 hover:bg-primary hover:text-white text-[#111618] dark:text-white p-2 rounded-lg transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-center mt-8 gap-2">
+<button class="h-10 w-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-800 disabled:opacity-50"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="h-10 w-10 flex items-center justify-center rounded-lg bg-primary text-white font-bold">1</button>
+<button class="h-10 w-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">2</button>
+<button class="h-10 w-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">3</button>
+<span class="text-gray-400">...</span>
+<button class="h-10 w-10 flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 text-gray-500 hover:bg-gray-50 dark:hover:bg-gray-800"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<!-- Sidebar / Cart Summary (Desktop sticky) -->
+<div class="w-full lg:w-80 shrink-0">
+<div class="sticky top-24">
+<div class="bg-white dark:bg-[#1c2a33] rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden">
+<div class="p-4 border-b border-gray-100 dark:border-gray-700 flex items-center justify-between bg-gray-50/50 dark:bg-gray-800/50">
+<h3 class="font-bold text-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+                                            Your Cart
+                                        </h3>
+<span class="bg-primary/10 text-primary text-xs font-bold px-2 py-1 rounded-full">2 Items</span>
+</div>
+<div class="p-4 flex flex-col gap-4 max-h-[400px] overflow-y-auto">
+<!-- Cart Item 1 -->
+<div class="flex gap-3">
+<div class="h-16 w-12 bg-gray-100 rounded bg-cover bg-center shrink-0" data-alt="Thumbnail cover of Chemistry textbook" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBe4qbR0wab9klvXo80foxH5w0EFYGp5TFhMoqUIGoFKJmwt4_b3wb4QvjGXGI3N4fD7WXPBYeWQb97m2zVjF78yqAkn2onPZ2BhaSWBhXXV2UusFFRux02v1nc8tYY2l5NdPQG7sJqYAROlPdsIeNqtOGcvH06ctJXtRwlvkY5zZts6VkU4USXthqS37uDfDjwlhIA5syytMajPljQ8mmKAv3GKjxwZ-8jC-qX4ZhjAMSA_yPfW8x--ce64R7RlhxdO7yPrIewgfm");'></div>
+<div class="flex flex-col flex-1 gap-1">
+<div class="flex justify-between items-start">
+<p class="text-sm font-medium leading-tight line-clamp-2 text-[#111618] dark:text-white">Chemistry: The Central Science</p>
+<button class="text-gray-400 hover:text-red-500"><span class="material-symbols-outlined text-sm">close</span></button>
+</div>
+<div class="flex justify-between items-end mt-auto">
+<span class="text-xs bg-gray-100 dark:bg-gray-700 px-1.5 py-0.5 rounded text-gray-600 dark:text-gray-300">Hardcover</span>
+<p class="text-sm font-bold text-primary">$85.00</p>
+</div>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="flex gap-3">
+<div class="h-16 w-12 bg-gray-100 rounded bg-cover bg-center shrink-0" data-alt="Thumbnail cover of Computer Science textbook" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFVZJTGjxf6rj_2oAETuvxB7ojRvqER8wveE6dyd_pn8ht504gWJeJLql0FzPlGDPPHl6HqBsQYJNGTnl9a_R160uzD7VaDC-8iTk3RGhvn4LYueeduVRc7AZa-37LADWQ-mMDChAsJFxF9Gefc_IzwFmXywkQVHKyiMa01w2OFUR_EEA4SplBFjxNupMCALzm_IaE01ZKc_9tt6kKNjfnUFjR79VHd5q4PF5nRtS2k01tVEqPfjQLGf0V6HxjuUSuqyvJsg0rItu7");'></div>
+<div class="flex flex-col flex-1 gap-1">
+<div class="flex justify-between items-start">
+<p class="text-sm font-medium leading-tight line-clamp-2 text-[#111618] dark:text-white">Computer Science Distilled</p>
+<button class="text-gray-400 hover:text-red-500"><span class="material-symbols-outlined text-sm">close</span></button>
+</div>
+<div class="flex justify-between items-end mt-auto">
+<span class="text-xs bg-blue-50 dark:bg-blue-900/30 px-1.5 py-0.5 rounded text-primary border border-primary/20">eBook</span>
+<p class="text-sm font-bold text-primary">$24.00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 dark:bg-gray-800/30 border-t border-gray-100 dark:border-gray-700">
+<div class="flex justify-between mb-2 text-sm text-[#617c89]">
+<span>Subtotal</span>
+<span>$109.00</span>
+</div>
+<div class="flex justify-between mb-4 text-sm text-[#617c89]">
+<span>Tax (Est.)</span>
+<span>$8.72</span>
+</div>
+<div class="flex justify-between mb-4 text-lg font-bold text-[#111618] dark:text-white border-t border-gray-200 dark:border-gray-700 pt-2">
+<span>Total</span>
+<span>$117.72</span>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold h-12 rounded-lg shadow-lg shadow-primary/30 flex items-center justify-center gap-2 transition-transform active:scale-95">
+                                            Checkout
+                                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<p class="text-xs text-center mt-3 text-[#617c89]">
+                                            Student Account Charge available
+                                        </p>
+</div>
+</div>
+<!-- Quick Links Box -->
+<div class="mt-6 p-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1c2a33]">
+<h4 class="font-bold text-sm mb-3 text-[#111618] dark:text-white">Need Help?</h4>
+<ul class="space-y-2 text-sm text-[#617c89]">
+<li class="flex items-center gap-2 hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-lg">help</span> FAQ &amp; Returns
+                                        </li>
+<li class="flex items-center gap-2 hover:text-primary cursor-pointer">
+<span class="material-symbols-outlined text-lg">mail</span> Contact Bookstore Support
+                                        </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Mobile Bottom Navigation (Visible only on small screens) -->
+<div class="fixed bottom-0 left-0 z-50 w-full h-16 bg-white dark:bg-[#1c2a33] border-t border-gray-200 dark:border-gray-700 md:hidden grid grid-cols-4 items-center justify-items-center">
+<a class="flex flex-col items-center gap-1 text-[#617c89] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#617c89] dark:text-gray-400" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-medium">Store</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-[#617c89] dark:text-gray-400 relative" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-medium">Cart</span>
+<span class="absolute top-0 right-3 h-2 w-2 rounded-full bg-primary"></span>
+</a>
+</div>
+</body></html>

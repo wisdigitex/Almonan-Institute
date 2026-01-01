@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Take Exam Page</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col text-[#111618] dark:text-[#e0e0e0]">
+<header class="sticky top-0 z-50 bg-white dark:bg-[#1a2c35] border-b border-[#f0f3f4] dark:border-[#2a3c45] shadow-sm">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-8 py-3 flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-primary text-sm font-medium leading-normal transition-colors" href="#">Courses</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Grades</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Calendar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center px-3 py-1 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-full text-xs font-medium text-yellow-700 dark:text-yellow-400">
+<span class="material-symbols-outlined text-[16px] mr-1">lock</span>
+                    Exam Mode Active
+                </div>
+<button class="flex items-center justify-center rounded-full size-10 bg-[#f0f3f4] dark:bg-[#23333e] text-[#111618] dark:text-white hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e] transition-colors relative">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border border-white dark:border-[#23333e]"></span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-white dark:ring-[#1a2c35]" data-alt="Student profile avatar showing a smiling young person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_8fDPdDHLM93M8OQ3nQnCSoQbLxMx20OC0SQCaqYlzQf2e5BZV3AVGvbkW_0r8UMFlSqPxoOwSoF7kqZ67qDE-oRxZud-E3whNvmvbpPTOKXRDRUgnDIFfakTrlcba15-sVqEAVgJbfffRCdIPu2K5OgqGL_j2uUb5Wn6fCFgyNcKH7P_GuB2bAXxnsmKvDQCOfzixCMfDwj8wQ1-tva0MY-Dl_6gf2rAR44XdkgjcBOtaVn1mkjndxLC7EDGAK3HA_DwPKVf66hj");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1280px] mx-auto px-4 sm:px-8 py-6">
+<div class="flex flex-wrap items-center gap-2 mb-6 text-sm">
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">CS 305</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Exams</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-[#111618] dark:text-white font-medium">Midterm Exam</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-8 flex flex-col gap-6">
+<div class="flex flex-col gap-2 pb-2 border-b border-[#e0e0e0] dark:border-[#2a3c45] mb-2">
+<h1 class="text-[#111618] dark:text-white text-2xl md:text-3xl font-bold leading-tight">
+                        Midterm: Advanced Data Structures
+                    </h1>
+<div class="flex flex-wrap gap-4 text-sm text-[#617c89] dark:text-[#94a3b8]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">person</span> Prof. Alan Turing
+                        </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">assignment</span> 25 Questions
+                        </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">verified</span> 100 Points Total
+                        </span>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1a2c35] rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden" id="q1">
+<div class="flex items-center justify-between p-4 bg-gray-50 dark:bg-[#23333e] border-b border-[#f0f3f4] dark:border-[#2a3c45]">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-sm">1</span>
+<span class="text-xs font-bold uppercase tracking-wider text-[#617c89] dark:text-[#94a3b8]">Multiple Choice</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-sm font-medium text-[#111618] dark:text-white">5 Points</span>
+<button class="text-[#617c89] dark:text-[#94a3b8] hover:text-yellow-500 transition-colors" title="Flag for review">
+<span class="material-symbols-outlined">flag</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<p class="text-lg font-medium text-[#111618] dark:text-white mb-6">
+                            In the context of Red-Black Trees, which of the following properties ensures that the tree remains approximately balanced?
+                        </p>
+<div class="flex flex-col gap-3">
+<label class="flex items-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all group has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input class="w-5 h-5 text-primary border-gray-300 focus:ring-primary dark:bg-gray-700 dark:border-gray-600" name="q1" type="radio"/>
+<span class="ml-3 text-[#111618] dark:text-[#e0e0e0]">Every path from the root to a leaf has the same length.</span>
+</label>
+<label class="flex items-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all group has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input class="w-5 h-5 text-primary border-gray-300 focus:ring-primary dark:bg-gray-700 dark:border-gray-600" name="q1" type="radio"/>
+<span class="ml-3 text-[#111618] dark:text-[#e0e0e0]">Every red node must have two black children.</span>
+</label>
+<label class="flex items-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all group has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input checked="" class="w-5 h-5 text-primary border-gray-300 focus:ring-primary dark:bg-gray-700 dark:border-gray-600" name="q1" type="radio"/>
+<span class="ml-3 text-[#111618] dark:text-[#e0e0e0]">Every path from a node to its descendant null nodes must contain the same number of black nodes.</span>
+</label>
+<label class="flex items-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all group has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<input class="w-5 h-5 text-primary border-gray-300 focus:ring-primary dark:bg-gray-700 dark:border-gray-600" name="q1" type="radio"/>
+<span class="ml-3 text-[#111618] dark:text-[#e0e0e0]">The root node must always be red.</span>
+</label>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1a2c35] rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden" id="q2">
+<div class="flex items-center justify-between p-4 bg-gray-50 dark:bg-[#23333e] border-b border-[#f0f3f4] dark:border-[#2a3c45]">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center size-8 rounded-full bg-white dark:bg-[#1a2c35] border border-[#dbe2e6] dark:border-[#2a3c45] text-[#111618] dark:text-white font-bold text-sm shadow-sm">2</span>
+<span class="text-xs font-bold uppercase tracking-wider text-[#617c89] dark:text-[#94a3b8]">True / False</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-sm font-medium text-[#111618] dark:text-white">2 Points</span>
+<button class="text-[#617c89] dark:text-[#94a3b8] hover:text-yellow-500 transition-colors" title="Flag for review">
+<span class="material-symbols-outlined">flag</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<p class="text-lg font-medium text-[#111618] dark:text-white mb-6">
+                            A hash table with separate chaining is guaranteed to have O(1) time complexity for search operations in the worst case.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<label class="flex-1 flex items-center justify-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 has-[:checked]:text-primary">
+<input class="hidden" name="q2" type="radio"/>
+<span class="font-bold text-lg">True</span>
+</label>
+<label class="flex-1 flex items-center justify-center p-4 rounded-lg border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-[#f6f7f8] dark:hover:bg-[#23333e] cursor-pointer transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 has-[:checked]:text-primary">
+<input class="hidden" name="q2" type="radio"/>
+<span class="font-bold text-lg">False</span>
+</label>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1a2c35] rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden" id="q3">
+<div class="flex items-center justify-between p-4 bg-gray-50 dark:bg-[#23333e] border-b border-[#f0f3f4] dark:border-[#2a3c45]">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center size-8 rounded-full bg-white dark:bg-[#1a2c35] border border-[#dbe2e6] dark:border-[#2a3c45] text-[#111618] dark:text-white font-bold text-sm shadow-sm">3</span>
+<span class="text-xs font-bold uppercase tracking-wider text-[#617c89] dark:text-[#94a3b8]">Short Answer</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-sm font-medium text-[#111618] dark:text-white">10 Points</span>
+<button class="text-[#617c89] dark:text-[#94a3b8] hover:text-yellow-500 transition-colors" title="Flag for review">
+<span class="material-symbols-outlined">flag</span>
+</button>
+</div>
+</div>
+<div class="p-6">
+<p class="text-lg font-medium text-[#111618] dark:text-white mb-2">
+                            Explain the primary difference between Depth-First Search (DFS) and Breadth-First Search (BFS) in terms of data structures used for implementation.
+                        </p>
+<p class="text-sm text-[#617c89] dark:text-[#94a3b8] mb-4 italic">Minimum 50 words.</p>
+<div class="relative">
+<textarea class="w-full min-h-[160px] p-4 bg-[#f6f7f8] dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] rounded-lg text-base text-[#111618] dark:text-white focus:ring-2 focus:ring-primary/50 focus:border-primary resize-y" placeholder="Type your answer here..."></textarea>
+<div class="absolute bottom-3 right-3 text-xs text-[#617c89] dark:text-[#94a3b8]">
+                                0 words
+                            </div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4">
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg text-[#617c89] dark:text-[#94a3b8] hover:bg-[#f0f3f4] dark:hover:bg-[#23333e] disabled:opacity-50 disabled:cursor-not-allowed transition-colors" disabled="">
+<span class="material-symbols-outlined">arrow_back</span>
+                        Previous
+                    </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-lg bg-[#f0f3f4] dark:bg-[#23333e] text-[#111618] dark:text-white hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e] font-medium transition-colors">
+                        Next Question
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-4 space-y-6">
+<div class="sticky top-24 z-20 space-y-6">
+<div class="bg-white dark:bg-[#1a2c35] rounded-xl shadow-lg border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden">
+<div class="bg-[#111618] dark:bg-[#101c22] p-4 text-center">
+<p class="text-xs font-bold uppercase tracking-widest text-[#94a3b8] mb-1">Time Remaining</p>
+<div class="flex items-center justify-center gap-2 text-white">
+<span class="material-symbols-outlined text-yellow-400 animate-pulse">timer</span>
+<span class="text-3xl font-mono font-bold tracking-wider">00:45:23</span>
+</div>
+</div>
+<div class="p-5">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-sm font-bold text-[#111618] dark:text-white">Question Navigator</h3>
+<span class="text-xs text-[#617c89] dark:text-[#94a3b8]">1 of 25 answered</span>
+</div>
+<div class="grid grid-cols-5 gap-2 mb-6">
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-primary text-white shadow-sm ring-2 ring-primary ring-offset-2 dark:ring-offset-[#1a2c35]">1</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">2</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">3</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-500 border border-yellow-200 dark:border-yellow-800 relative">
+                                    4
+                                    <div class="absolute top-0 right-0 size-2 bg-yellow-500 rounded-full -mr-1 -mt-1 border border-white dark:border-[#1a2c35]"></div>
+</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">5</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">6</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">7</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">8</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">9</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">10</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">11</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">12</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">13</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">14</button>
+<button class="h-9 w-full rounded flex items-center justify-center text-sm font-bold bg-[#f0f3f4] dark:bg-[#23333e] text-[#617c89] dark:text-[#94a3b8] hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e]">15</button>
+</div>
+<div class="flex flex-wrap gap-x-4 gap-y-2 mb-6">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded bg-primary"></div>
+<span class="text-xs text-[#617c89] dark:text-[#94a3b8]">Answered</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-3 rounded bg-[#f0f3f4] dark:bg-[#23333e] border border-gray-300 dark:border-gray-600"></div>
+<span class="text-xs text-[#617c89] dark:text-[#94a3b8]">Unanswered</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="size-3 rounded bg-yellow-100 border border-yellow-300"></div>
+<span class="text-xs text-[#617c89] dark:text-[#94a3b8]">Flagged</span>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full flex items-center justify-center gap-2 py-3 bg-primary hover:bg-sky-500 text-white font-bold rounded-lg transition-all shadow-md hover:shadow-lg">
+                                    Submit Exam
+                                    <span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+<button class="w-full text-sm text-[#617c89] dark:text-[#94a3b8] hover:text-[#111618] dark:hover:text-white underline">
+                                    Save Progress &amp; Exit
+                                </button>
+</div>
+</div>
+</div>
+<div class="bg-blue-50 dark:bg-blue-900/10 rounded-lg p-4 border border-blue-100 dark:border-blue-900/30">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400">help</span>
+<div>
+<h4 class="text-sm font-bold text-blue-900 dark:text-blue-100">Need Help?</h4>
+<p class="text-xs text-blue-800 dark:text-blue-300 mt-1 leading-relaxed">
+                                    Facing technical issues? Don't panic. Your progress is auto-saved. Contact proctor support at <a class="underline font-medium" href="#">support@university.edu</a>.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+</body></html>

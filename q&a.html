@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Module Q&amp;A Page - Student Portal</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2730",
+                        "text-main": "#111618",
+                        "text-sub": "#617c89",
+                        "border-color": "#e0e4e7"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "Noto Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white transition-colors duration-200 min-h-screen flex flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-color bg-surface-light dark:bg-surface-dark px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-4 text-text-main dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Dashboard</a>
+<a class="text-primary text-sm font-medium leading-normal" href="#">Modules</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Grades</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Resources</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full p-2 text-text-sub hover:bg-background-light dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="Student profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDekjDG_CBNhgtQRCY1dfI163DEMSMF2E1WkZ2v1Bv5XR9A2PSRQhLkfuPcLixDjjjP6ONLpSTv-OFT7tRHKnBtkW9RaDdj65CkLZLDxv_QqUx5N680aqVZ4GzPuFJ2QUoaxUnqAs2SlgH32UlSmN55aalIUUZZTmbjcjVwhK3MducTsfGo6s3g2BBDVXwxcH1QmbEeOTLARyGOONmIEu64RWZB-YUqNP5QcP2aYQ7p4zG4pNai2Q_pXkT42a2fwKULDyGdy1JfLuz");'></div>
+</div>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="flex-1 flex flex-col px-4 md:px-10 lg:px-40 py-6 w-full max-w-[1600px] mx-auto">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 px-4 mb-4">
+<a class="text-text-sub hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Dashboard</a>
+<span class="text-text-sub text-sm font-medium leading-normal">/</span>
+<a class="text-text-sub hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">My Modules</a>
+<span class="text-text-sub text-sm font-medium leading-normal">/</span>
+<span class="text-text-main dark:text-white text-sm font-medium leading-normal">COMP101</span>
+</div>
+<!-- Page Heading & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 px-4 mb-8">
+<div class="flex flex-col gap-1">
+<h1 class="text-[32px] font-bold leading-tight tracking-tight text-text-main dark:text-white">COMP101: Data Structures</h1>
+<p class="text-text-sub text-sm">Module Q&amp;A Forum</p>
+</div>
+<button class="flex items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-background-light dark:bg-surface-dark border border-border-color text-text-main dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors text-sm font-medium">
+<span class="material-symbols-outlined mr-2 text-[20px]">arrow_back</span>
+<span>Back to Dashboard</span>
+</button>
+</div>
+<!-- Two Column Layout -->
+<div class="flex flex-col lg:flex-row gap-6 px-4 h-full flex-1 min-h-[600px]">
+<!-- Left Column: Search, Filters, List -->
+<div class="w-full lg:w-1/3 flex flex-col gap-4 min-w-[320px]">
+<!-- Action & Search -->
+<div class="flex flex-col gap-3">
+<button class="w-full flex items-center justify-center rounded-lg h-12 px-5 bg-primary text-white hover:bg-sky-600 transition-colors shadow-sm gap-2 text-base font-bold">
+<span class="material-symbols-outlined">add</span>
+<span>Ask a Question</span>
+</button>
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-text-sub">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-3 border-none rounded-lg leading-5 bg-white dark:bg-surface-dark text-text-main dark:text-white placeholder-text-sub focus:outline-none focus:ring-2 focus:ring-primary sm:text-sm shadow-sm" placeholder="Search questions..." type="text"/>
+</div>
+</div>
+<!-- Filters -->
+<div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<button class="whitespace-nowrap px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">All Questions</button>
+<button class="whitespace-nowrap px-3 py-1.5 rounded-full bg-white dark:bg-surface-dark text-text-sub hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 border border-transparent hover:border-border-color transition-colors text-sm font-medium">Unresolved</button>
+<button class="whitespace-nowrap px-3 py-1.5 rounded-full bg-white dark:bg-surface-dark text-text-sub hover:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 border border-transparent hover:border-border-color transition-colors text-sm font-medium">Instructor Replied</button>
+</div>
+<!-- Question List -->
+<div class="flex flex-col gap-3 overflow-y-auto max-h-[calc(100vh-350px)] pr-1 custom-scrollbar">
+<!-- Active Item -->
+<div class="p-4 rounded-xl bg-white dark:bg-surface-dark border-l-4 border-primary shadow-sm cursor-pointer hover:shadow-md transition-shadow relative">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-semibold text-text-main dark:text-white pr-6 line-clamp-2">How do I implement a Binary Search Tree correctly?</h3>
+</div>
+<p class="text-sm text-text-sub line-clamp-2 mb-3">I'm struggling with the recursion logic in the lecture specifically around the deletion of nodes with two children...</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-gray-200 dark:bg-gray-700 bg-cover bg-center" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANZw2qJeIdsNy0gbR7rWUgPLr2PTuZpa2Xtc10FUkANeDrW6iFUe4cq3f437NccfcvUguoNT5ff9yH1LPLuwVfL2vHloNb5iwXDmJ7rd-mx6ccNrT0v1WR6iOvBQ_pUCjIc9EUaysdwnk1WPaBQwMBloMW9aetVAQBHBmSQgmf8Ju4Rzvs-HmIbvhnYJqKXxSbm8ADw2jz4Yl5TKWxa5chIS7_TaeVb6VDicoHhtvqhZ7frJUtpp_iW_bwReOGb3hkEBFQDptG2JpN");'></div>
+<span class="text-xs text-text-sub">Sarah J. • 2h ago</span>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+<span class="material-symbols-outlined text-[14px] mr-1">check_circle</span>
+                                Staff Replied
+                            </span>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="p-4 rounded-xl bg-white dark:bg-surface-dark border border-transparent hover:border-border-color shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-medium text-text-main dark:text-white pr-6 line-clamp-2">Clarification on Assignment 2 deadline</h3>
+</div>
+<p class="text-sm text-text-sub line-clamp-2 mb-3">Is the deadline strictly midnight or is there a grace period for submission delays due to server load?</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-blue-100 dark:bg-blue-900 flex items-center justify-center text-primary text-[10px] font-bold">JD</div>
+<span class="text-xs text-text-sub">John D. • 5h ago</span>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800 dark:bg-gray-700 dark:text-gray-300">
+                                3 Replies
+                            </span>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="p-4 rounded-xl bg-white dark:bg-surface-dark border border-transparent hover:border-border-color shadow-sm cursor-pointer hover:shadow-md transition-all">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-medium text-text-main dark:text-white pr-6 line-clamp-2">Big O notation confusion</h3>
+</div>
+<p class="text-sm text-text-sub line-clamp-2 mb-3">Can someone explain why merge sort is O(n log n) in simple terms?</p>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full bg-cover bg-center" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWqCW6GrQK7Yq2NpekRVjYdUn7dQVLI5RMadjeVylETLbfwtUdMeKyjA7FGsCtXCY3bZ5riubq7XTxXiedUuOL2CLNt63X2reN8g7Z3pXt4Dp9VXZFIQ_tK_Y3eyFktGaTgnqcReGZol1Z5rsFRqEmB7Oo84jFDtbXKcx5SsyQRE_IwvJc9YcmVZplchBkBAbciDa6kNyRt3qeZ04CZvD3GSV7hbTo_0nmCMI0W2T6d5K10Lg82TozK4FpBKN5wEJFyNBuxCZlWCGk");'></div>
+<span class="text-xs text-text-sub">Mike T. • 1d ago</span>
+</div>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-blue-50 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300">
+<span class="material-symbols-outlined text-[14px] mr-1">thumb_up</span>
+                                Solved
+                            </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Detailed View -->
+<div class="w-full lg:w-2/3 flex flex-col bg-white dark:bg-surface-dark rounded-xl shadow-sm border border-border-color overflow-hidden">
+<!-- Main Question Content -->
+<div class="p-6 md:p-8 border-b border-border-color">
+<div class="flex items-center gap-3 mb-6">
+<div class="size-12 rounded-full bg-cover bg-center" data-alt="Sarah J profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDbH1Xl85baBU0JLVUadFXsE4lTo4Bxg81dwdoJQlFWtVHCxCH5zEg3TClgDTZKA9AE3_wfiiDafC-L-JOaLjTSZ_Pq8OGJd3NDelbvWFOfoqwtxP9CXjVJNB52R6fl89ktGVxwqezcKyi7ovMOakAnfKnmacbuBSdxs8dsbR79rFCYydUSe16MFtcacPPnPy6zRgH7CAKCMxpHcc1htzjXn4S8ASXLn31IB9JzD4KjvkyHGT1Lk7bnQN3EmNAJcv4Pf2pcfpvxtNd");'></div>
+<div>
+<h2 class="text-xl md:text-2xl font-bold text-text-main dark:text-white leading-tight">How do I implement a Binary Search Tree correctly?</h2>
+<div class="flex items-center gap-2 text-sm mt-1">
+<span class="font-medium text-text-main dark:text-gray-200">Sarah Jenkins</span>
+<span class="text-text-sub">•</span>
+<span class="text-text-sub">2 hours ago</span>
+<span class="text-text-sub">•</span>
+<span class="px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-xs font-medium text-text-sub">Lecture 4</span>
+</div>
+</div>
+</div>
+<div class="prose dark:prose-invert max-w-none text-text-main dark:text-gray-300 leading-relaxed mb-6">
+<p>Hi everyone, I'm currently working on the assignment and I'm a bit stuck on the BST implementation.</p>
+<p>I understand the basic insertion logic, but I'm struggling with the recursion logic specifically around the deletion of nodes with two children. Should I be finding the in-order predecessor or successor?</p>
+<div class="bg-gray-50 dark:bg-gray-900 p-4 rounded-lg font-mono text-sm border border-border-color my-4">
+<code>
+                                // My current attempt<br/>
+                                if (node.left != null &amp;&amp; node.right != null) {<br/>
+                                  Node successor = findMin(node.right);<br/>
+                                  node.value = successor.value;<br/>
+                                  // confused here...<br/>
+                                }
+                            </code>
+</div>
+<p>Any help or pseudocode would be appreciated!</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-1.5 text-text-sub hover:text-primary transition-colors text-sm font-medium group">
+<span class="material-symbols-outlined text-[20px] group-hover:fill-current">thumb_up</span>
+<span>12 Upvotes</span>
+</button>
+<button class="flex items-center gap-1.5 text-text-sub hover:text-primary transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span>Reply</span>
+</button>
+<button class="ml-auto text-text-sub hover:text-text-main transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+</button>
+</div>
+</div>
+<!-- Responses Section -->
+<div class="flex-1 bg-gray-50/50 dark:bg-transparent overflow-y-auto p-6 md:p-8 flex flex-col gap-6">
+<h3 class="text-sm font-bold text-text-sub uppercase tracking-wider mb-2">2 Replies</h3>
+<!-- Staff Reply -->
+<div class="flex gap-4">
+<div class="flex-shrink-0">
+<div class="size-10 rounded-full bg-cover bg-center ring-2 ring-primary ring-offset-2 ring-offset-white dark:ring-offset-surface-dark" data-alt="Professor Alan profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDF_zkHRieiXm1KJkXF6bqNwRbHqsayLLB5Xlc02aQ02xIMdpL5I46ut3Cfg5Mv64lJWkDsMUO20eC4-vI8j744Moxw8mrgWJ-ILajdndXvTHF5oqOLGK6i8lJFMXqGf1y57fJ-3lbuNcz_YSEC-vUjqZ2F_cRPRb-J-ZWdQcoWueRuSfLwhJizIrjoAexerSkPXL0ytzKl0ophQkm4s6ns4gTRx3YTq6bsfQQ0lkk5Z9mltgEA2UnnBN2ftOL1CSdhUDJ9vUzKq0fi");'></div>
+</div>
+<div class="flex-1">
+<div class="bg-white dark:bg-surface-dark dark:border dark:border-border-color p-4 rounded-xl rounded-tl-none shadow-sm relative group">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="font-bold text-text-main dark:text-white">Prof. Alan Turing</span>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-0.5 rounded-full border border-primary/20 uppercase tracking-wide">Instructor</span>
+</div>
+<span class="text-xs text-text-sub">1h ago</span>
+</div>
+<p class="text-text-main dark:text-gray-300 text-sm leading-relaxed">
+                                    Great question, Sarah! Generally, finding the <b>in-order successor</b> (minimum value in the right subtree) is the standard approach because it preserves the sorted property of the BST.
+                                    <br/><br/>
+                                    Try visualizing the stack trace. Once you swap the value, you simply call the delete function recursively on the right subtree to remove that successor node.
+                                </p>
+</div>
+<div class="flex items-center gap-4 mt-2 ml-2">
+<button class="text-xs font-medium text-text-sub hover:text-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span> Helpful (5)
+                                </button>
+<button class="text-xs font-medium text-text-sub hover:text-primary transition-colors">Reply</button>
+</div>
+</div>
+</div>
+<!-- Student Reply -->
+<div class="flex gap-4">
+<div class="flex-shrink-0">
+<div class="size-10 rounded-full bg-purple-100 flex items-center justify-center text-purple-600 font-bold">
+                                MT
+                            </div>
+</div>
+<div class="flex-1">
+<div class="bg-white dark:bg-surface-dark dark:border dark:border-border-color p-4 rounded-xl rounded-tl-none shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<span class="font-bold text-text-main dark:text-white">Mike T.</span>
+<span class="text-xs text-text-sub">45m ago</span>
+</div>
+<p class="text-text-main dark:text-gray-300 text-sm leading-relaxed">
+                                    I found this video really helpful for understanding the visual part of it: <a class="text-primary hover:underline" href="#">Link to BST Deletion Tutorial</a>. It breaks down the 3 cases clearly.
+                                </p>
+</div>
+<div class="flex items-center gap-4 mt-2 ml-2">
+<button class="text-xs font-medium text-text-sub hover:text-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span> Like (1)
+                                </button>
+<button class="text-xs font-medium text-text-sub hover:text-primary transition-colors">Reply</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-6 bg-white dark:bg-surface-dark border-t border-border-color">
+<div class="flex gap-4">
+<div class="size-10 rounded-full bg-cover bg-center shrink-0 hidden md:block" data-alt="Current user avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSZBlNxW9oo6WbXyadrFPaz83ft4LSIuhHgq6MBPyK00XpSlHQeP1iZbyTsWtK0R2_sA2wqVgpHWtJtNc1goHaPSb77txFZuZtesVzoXRj8DEErrYm371fOtsl3GfznoaV0ClcUi9wXFGCWvamQsMW70iiiOMjFER08BSe_OkBkBzguAddQMb9WT9dMA_ahItp0bu2qgRG_pihapvPwtRk1TnXHOlAMzYWoaTau-9PC9V2PV8dAcdptXAGoT5RTE7up7NZUdaldgOh");'></div>
+<div class="flex-1">
+<div class="relative rounded-lg border border-border-color shadow-sm bg-gray-50 dark:bg-gray-900 focus-within:ring-1 focus-within:ring-primary focus-within:border-primary transition-all">
+<div class="flex items-center gap-1 p-2 border-b border-border-color bg-white dark:bg-surface-dark rounded-t-lg">
+<button class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-text-sub transition-colors" title="Bold">
+<span class="material-symbols-outlined text-[18px]">format_bold</span>
+</button>
+<button class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-text-sub transition-colors" title="Italic">
+<span class="material-symbols-outlined text-[18px]">format_italic</span>
+</button>
+<button class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-text-sub transition-colors" title="Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+<button class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-text-sub transition-colors" title="Code">
+<span class="material-symbols-outlined text-[18px]">code</span>
+</button>
+<button class="p-1.5 rounded hover:bg-gray-100 dark:hover:bg-gray-800 text-text-sub transition-colors ml-auto" title="Image">
+<span class="material-symbols-outlined text-[18px]">image</span>
+</button>
+</div>
+<textarea class="block w-full border-0 bg-transparent p-3 text-text-main dark:text-white placeholder-text-sub focus:ring-0 sm:text-sm resize-none" placeholder="Write a helpful reply..." rows="3"></textarea>
+</div>
+<div class="flex justify-end mt-3">
+<button class="bg-primary text-white text-sm font-bold py-2 px-6 rounded-lg hover:bg-sky-600 transition-colors shadow-sm">
+                                    Post Reply
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

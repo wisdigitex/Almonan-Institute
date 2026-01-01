@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Course Details - Student Portal</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "surface-dark": "#1a2c35",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155; 
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111618] dark:text-white font-display transition-colors duration-200">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f0f3f4] dark:border-gray-800 bg-white dark:bg-surface-dark px-4 py-3 shadow-sm md:px-10">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-[#111618] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined !text-[32px]">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<nav class="hidden items-center gap-9 md:flex">
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Dashboard</a>
+<a class="text-sm font-medium leading-normal text-primary" href="#">Catalog</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">My Courses</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Schedule</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8">
+<label class="hidden min-w-40 flex-col md:flex md:w-64">
+<div class="flex h-10 w-full items-stretch rounded-lg bg-[#f0f3f4] dark:bg-background-dark">
+<div class="flex items-center justify-center rounded-l-lg pl-4 text-[#617c89]">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="h-full w-full rounded-lg rounded-l-none border-none bg-transparent px-4 pl-2 text-base text-[#111618] dark:text-white placeholder:text-[#617c89] focus:ring-0" placeholder="Search courses"/>
+</div>
+</label>
+<button class="relative flex h-10 w-10 items-center justify-center rounded-full bg-[#f0f3f4] dark:bg-gray-700 md:hidden">
+<span class="material-symbols-outlined text-[#111618] dark:text-white">search</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" data-alt="User profile picture placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBipRsEm8HdWEyaMTd8zSMA3CU2WpbQDSrf2I5YVrQtHkABOD2qMRoBAVlpstyP0bRzl4W6C9PJG6GqPkwqDUh10UkfJpG1VpOQBDX5848ynCCf_BO9NuATKNEDUFAOddL9nqDhgz4D6WZJ3OlJyuWUOheT03uAmMeb0PbI6CPYw_cMXGlG_k8o6cFIPxYE_6dj-aKM13PDwiwwBi0RXhHSKPO_2q871bS7bydJKOVLKd0XXqDMlhujBPuGBUs8dwJG6DQy7Wyt2OHh");'></div>
+</div>
+</header>
+<!-- Main Content Wrapper -->
+<main class="flex-1 px-4 py-8 md:px-10 lg:px-20 xl:px-40">
+<div class="mx-auto flex max-w-7xl flex-col gap-8">
+<!-- Breadcrumbs -->
+<nav class="flex flex-wrap gap-2 text-sm">
+<a class="font-medium text-[#617c89] hover:text-primary" href="#">Home</a>
+<span class="font-medium text-[#617c89]">/</span>
+<a class="font-medium text-[#617c89] hover:text-primary" href="#">Course Catalog</a>
+<span class="font-medium text-[#617c89]">/</span>
+<span class="font-medium text-[#111618] dark:text-white">Data Science</span>
+</nav>
+<!-- Hero Section -->
+<section class="flex flex-col gap-8 lg:flex-row lg:items-start">
+<!-- Video/Image Preview -->
+<div class="group relative aspect-video w-full overflow-hidden rounded-xl bg-gray-200 lg:w-[500px] shrink-0">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Data science visualization on a laptop screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6Bi1-ADV9lCy5RnUvvNTuh2QLAwMcGjiMLurj71h1cbp_6kRjKc58iD6YQx3ubD6-IIgvO0vTCG8v3Gw0tj-rKVpUXKj1Z04Alqq7mXn1Ov77jhZp5zpp32FJfiK3Pu6ssxON9sp2XysYs-HTp6LRL0Z1sIizPEoMowGoryugo8t9b-l9tu3Sb57oEvdGCXPxmbtJs4BvlH1bY9hNlUIkPdfGfqWWw-hOxpACF5wTO-zqZJIiM9kFZf_UED7fg4zAAhfquGRmX6WE");'></div>
+<div class="absolute inset-0 flex items-center justify-center bg-black/30 transition-colors group-hover:bg-black/40">
+<button class="flex h-16 w-16 items-center justify-center rounded-full bg-white/90 text-primary shadow-lg backdrop-blur-sm transition-transform hover:scale-110">
+<span class="material-symbols-outlined !text-[40px] ml-1">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- Course Header Info -->
+<div class="flex flex-col gap-4 py-2 lg:justify-center">
+<div class="flex items-center gap-2">
+<span class="rounded bg-primary/10 px-2 py-1 text-xs font-bold uppercase tracking-wider text-primary">Beginner Friendly</span>
+<span class="rounded bg-green-500/10 px-2 py-1 text-xs font-bold uppercase tracking-wider text-green-600 dark:text-green-400">Best Seller</span>
+</div>
+<h1 class="text-3xl font-black leading-tight tracking-tight text-[#111618] dark:text-white md:text-4xl lg:text-5xl">
+                            Introduction to Data Science
+                        </h1>
+<p class="text-base font-normal leading-relaxed text-[#111618]/80 dark:text-gray-300 md:text-lg">
+                            Master Python, Machine Learning, and Data Visualization in this comprehensive 12-week bootcamp designed for absolute beginners.
+                        </p>
+<!-- Ratings -->
+<div class="flex flex-wrap items-center gap-4 text-sm font-medium">
+<div class="flex items-center text-yellow-500">
+<span class="material-symbols-outlined !text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[20px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[20px]">star_half</span>
+<span class="ml-2 text-base text-[#111618] dark:text-white">4.8</span>
+</div>
+<span class="text-[#617c89]">(1,240 ratings)</span>
+<span class="text-[#617c89]">•</span>
+<span class="text-[#617c89]">12,500 students enrolled</span>
+</div>
+<!-- Mobile Only CTA (Visible < lg) -->
+<div class="mt-4 flex gap-4 lg:hidden">
+<button class="flex h-12 flex-1 items-center justify-center rounded-lg bg-primary px-6 text-base font-bold text-white shadow-md transition-colors hover:bg-primary/90">
+                                Enroll Now
+                            </button>
+<button class="flex h-12 w-12 items-center justify-center rounded-lg border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark text-[#111618] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Page Layout: 2 Columns -->
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-3 xl:gap-12">
+<!-- Left Content Column -->
+<div class="lg:col-span-2 flex flex-col gap-10">
+<!-- Tabs Navigation -->
+<div class="sticky top-[72px] z-40 -mx-4 overflow-x-auto bg-background-light/95 px-4 backdrop-blur-sm dark:bg-background-dark/95 md:mx-0 md:px-0">
+<div class="flex min-w-max border-b border-[#dbe2e6] dark:border-gray-700 gap-8">
+<a class="border-b-[3px] border-primary pb-3 pt-4 text-sm font-bold text-[#111618] dark:text-white" href="#overview">Overview</a>
+<a class="border-b-[3px] border-transparent pb-3 pt-4 text-sm font-bold text-[#617c89] hover:text-primary dark:text-gray-400" href="#curriculum">Curriculum</a>
+<a class="border-b-[3px] border-transparent pb-3 pt-4 text-sm font-bold text-[#617c89] hover:text-primary dark:text-gray-400" href="#instructor">Instructor</a>
+<a class="border-b-[3px] border-transparent pb-3 pt-4 text-sm font-bold text-[#617c89] hover:text-primary dark:text-gray-400" href="#reviews">Reviews</a>
+</div>
+</div>
+<!-- Overview Section -->
+<div class="flex flex-col gap-6" id="overview">
+<h3 class="text-2xl font-bold text-[#111618] dark:text-white">About This Course</h3>
+<div class="prose prose-lg dark:prose-invert max-w-none text-[#111618]/80 dark:text-gray-300">
+<p>
+                                    Data science is one of the fastest-growing fields in the world. This course provides a complete introduction to the core concepts and tools you need to start your career. You don't need a math degree or prior coding experience—just curiosity and a willingness to learn.
+                                </p>
+<p class="mt-4">
+                                    We start with the basics of Python programming, specifically tailored for data tasks. Then, we move into data manipulation with Pandas, numerical computing with NumPy, and creating stunning visualizations with Matplotlib and Seaborn. Finally, you'll dip your toes into Machine Learning with Scikit-Learn.
+                                </p>
+</div>
+<!-- What You'll Learn Grid -->
+<div class="mt-6 rounded-xl border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark p-6 md:p-8">
+<h4 class="mb-6 text-xl font-bold text-[#111618] dark:text-white">What You'll Learn</h4>
+<div class="grid gap-4 sm:grid-cols-2">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Write clean, efficient Python code</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Analyze real-world datasets using Pandas</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Build predictive models with Scikit-Learn</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Create compelling charts with Matplotlib</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Understand statistical significance</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined mt-0.5 text-primary">check_circle</span>
+<span class="text-sm md:text-base dark:text-gray-200">Deploy your first ML model to the web</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Syllabus / Curriculum Section -->
+<div class="flex flex-col gap-6 pt-6" id="curriculum">
+<h3 class="text-2xl font-bold text-[#111618] dark:text-white">Course Syllabus</h3>
+<p class="text-[#617c89] dark:text-gray-400">12 Sections • 35 Lectures • 12h 45m Total Length</p>
+<div class="flex flex-col overflow-hidden rounded-xl border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark">
+<!-- Module 1 -->
+<details class="group border-b border-[#dbe2e6] dark:border-gray-700 open:bg-gray-50 dark:open:bg-gray-800/50">
+<summary class="flex cursor-pointer items-center justify-between p-5 font-bold text-[#111618] dark:text-white focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+<span>Module 1: Python Fundamentals</span>
+</div>
+<span class="text-sm font-medium text-[#617c89]">3 Lectures • 45m</span>
+</summary>
+<div class="flex flex-col gap-3 px-5 pb-5 pl-12">
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Installing Python and Anaconda</span>
+</div>
+<span>10:00</span>
+</div>
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Variables and Data Types</span>
+</div>
+<span>15:00</span>
+</div>
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Loops and Logic</span>
+</div>
+<span>20:00</span>
+</div>
+</div>
+</details>
+<!-- Module 2 -->
+<details class="group border-b border-[#dbe2e6] dark:border-gray-700 open:bg-gray-50 dark:open:bg-gray-800/50">
+<summary class="flex cursor-pointer items-center justify-between p-5 font-bold text-[#111618] dark:text-white focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+<span>Module 2: Data Analysis with Pandas</span>
+</div>
+<span class="text-sm font-medium text-[#617c89]">4 Lectures • 1h 10m</span>
+</summary>
+<div class="flex flex-col gap-3 px-5 pb-5 pl-12">
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">play_circle</span>
+<span>Introduction to DataFrames</span>
+</div>
+<span>15:00</span>
+</div>
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Data Cleaning Techniques</span>
+</div>
+<span>25:00</span>
+</div>
+</div>
+</details>
+<!-- Module 3 -->
+<details class="group open:bg-gray-50 dark:open:bg-gray-800/50">
+<summary class="flex cursor-pointer items-center justify-between p-5 font-bold text-[#111618] dark:text-white focus:outline-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+<span>Module 3: Visualization &amp; Plotting</span>
+</div>
+<span class="text-sm font-medium text-[#617c89]">5 Lectures • 2h 00m</span>
+</summary>
+<div class="flex flex-col gap-3 px-5 pb-5 pl-12">
+<div class="flex items-center justify-between text-sm text-[#617c89] dark:text-gray-300">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Matplotlib Basics</span>
+</div>
+<span>20:00</span>
+</div>
+</div>
+</details>
+</div>
+</div>
+<!-- Instructor Section -->
+<div class="flex flex-col gap-6 pt-6" id="instructor">
+<h3 class="text-2xl font-bold text-[#111618] dark:text-white">Your Instructor</h3>
+<div class="rounded-xl border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark p-6">
+<div class="flex flex-col gap-6 sm:flex-row">
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-full bg-gray-200">
+<img alt="Sarah Chen Headshot" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZFnZfr5D-MHVZGa0C8lNLw3y4UjpD_RVwZrJ_29Q7rRfTYI277mqAxYCpGB4kN8Z-11Dt1QmuoQq1Wx6EZblxlovK8AsTY1OWV1kBrfQk8xM9IMXF-aNUI_JkYYbPLd1c9Um2YdX-bxmf1HTCcmh7xpMFEPGD5SIusyDAFxhegeqvUCvAe8V7eh1pDrdLhWVP-XWzBCA6xEn3dIaZyRFsrAVcjdw5AELiFQ7-BNmvr9Y2WY5iWJQFFCLqZnq3qruqKtg_JrW2--5l"/>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="text-xl font-bold text-[#111618] dark:text-white">Sarah Chen</h4>
+<p class="text-sm font-medium text-primary">Senior Data Scientist at TechCorp</p>
+<div class="flex gap-4 text-sm text-[#617c89] dark:text-gray-400">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">school</span>
+<span>15 Courses</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">group</span>
+<span>45,000 Students</span>
+</div>
+</div>
+<p class="mt-2 text-sm leading-relaxed text-[#111618]/80 dark:text-gray-300">
+                                            Sarah is a seasoned Data Scientist with over 10 years of experience in the tech industry. She has helped build recommendation engines for major streaming services and currently leads AI research at TechCorp. She is passionate about making complex topics accessible.
+                                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Reviews Section -->
+<div class="flex flex-col gap-6 pt-6 pb-12" id="reviews">
+<h3 class="text-2xl font-bold text-[#111618] dark:text-white">Student Feedback</h3>
+<div class="flex flex-col gap-8 md:flex-row">
+<!-- Rating Summary -->
+<div class="flex flex-col items-center justify-center rounded-xl bg-white dark:bg-surface-dark p-6 text-center shadow-sm md:w-1/3">
+<h2 class="text-5xl font-black text-[#111618] dark:text-white">4.8</h2>
+<div class="my-2 flex text-yellow-500">
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined fill-current">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+<p class="text-sm font-medium text-[#617c89]">Course Rating</p>
+</div>
+<!-- Bars -->
+<div class="flex flex-1 flex-col gap-2 justify-center">
+<div class="flex items-center gap-3">
+<div class="h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-full w-[80%] rounded-full bg-primary"></div>
+</div>
+<div class="flex min-w-[60px] items-center text-xs text-[#617c89]">
+<span class="font-bold text-[#111618] dark:text-white mr-1">5</span> stars
+                                        </div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-full w-[15%] rounded-full bg-primary"></div>
+</div>
+<div class="flex min-w-[60px] items-center text-xs text-[#617c89]">
+<span class="font-bold text-[#111618] dark:text-white mr-1">4</span> stars
+                                        </div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-full w-[3%] rounded-full bg-primary"></div>
+</div>
+<div class="flex min-w-[60px] items-center text-xs text-[#617c89]">
+<span class="font-bold text-[#111618] dark:text-white mr-1">3</span> stars
+                                        </div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-full w-[1%] rounded-full bg-primary"></div>
+</div>
+<div class="flex min-w-[60px] items-center text-xs text-[#617c89]">
+<span class="font-bold text-[#111618] dark:text-white mr-1">2</span> stars
+                                        </div>
+</div>
+<div class="flex items-center gap-3">
+<div class="h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="h-full w-[1%] rounded-full bg-primary"></div>
+</div>
+<div class="flex min-w-[60px] items-center text-xs text-[#617c89]">
+<span class="font-bold text-[#111618] dark:text-white mr-1">1</span> star
+                                        </div>
+</div>
+</div>
+</div>
+<!-- Individual Review -->
+<div class="mt-4 flex gap-4 border-t border-[#dbe2e6] dark:border-gray-700 pt-6">
+<div class="h-10 w-10 shrink-0 overflow-hidden rounded-full bg-gray-300">
+<img alt="Reviewer" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzp4N8zNnfNKa8_yG3nD3CR-oHgayvwUbrE_ItGvJ0FxbIhxR1ftWJeZ56eVeN22_5e8zdiVfYF0ESYxgep2gQjtiM63wEEX_TJ3xmACVvndS-7PqrGiI4vjYcKwmO8imWlCRDqJxOAj5vOQq2ip3LbRYEya6WPOhuhnUJqIzeKeVDQyDhTPdqUkGqKu1zAX88LJI6u78ZojzVzhPRT_lTUdPPkxTArW2f9xR7gNNcouuoM45FkT6lUw3IrLWoo8dfbK9NdKPgf1py"/>
+</div>
+<div>
+<h5 class="font-bold text-[#111618] dark:text-white">Michael T.</h5>
+<div class="my-1 flex text-yellow-500 text-xs">
+<span class="material-symbols-outlined !text-[14px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[14px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[14px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[14px] fill-current">star</span>
+<span class="material-symbols-outlined !text-[14px] fill-current">star</span>
+<span class="ml-2 text-[#617c89]">2 weeks ago</span>
+</div>
+<p class="text-sm text-[#111618]/80 dark:text-gray-300">
+                                        Excellent course for beginners! The Python section was very well explained. I wish there were more practice exercises for the Matplotlib section, but overall great value.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Sticky Sidebar Column -->
+<div class="hidden lg:block lg:col-span-1">
+<div class="sticky top-[100px] flex flex-col gap-6">
+<!-- Enrollment Card -->
+<div class="overflow-hidden rounded-2xl border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark shadow-lg">
+<div class="p-6">
+<div class="mb-6 flex items-end gap-2">
+<span class="text-3xl font-black text-[#111618] dark:text-white">$49.99</span>
+<span class="mb-1 text-sm font-medium text-[#617c89] line-through">$199.99</span>
+<span class="mb-1 text-sm font-bold text-green-600 dark:text-green-400">75% OFF</span>
+</div>
+<button class="mb-3 flex h-12 w-full items-center justify-center rounded-lg bg-primary text-base font-bold text-white shadow-md transition-colors hover:bg-primary/90">
+                                        Enroll Now
+                                    </button>
+<p class="mb-6 text-center text-xs text-[#617c89]">30-Day Money-Back Guarantee</p>
+<div class="flex flex-col gap-4">
+<h5 class="text-sm font-bold text-[#111618] dark:text-white">This course includes:</h5>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">video_library</span>
+<span>35 hours on-demand video</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">article</span>
+<span>12 articles</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">download</span>
+<span>5 downloadable resources</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">all_inclusive</span>
+<span>Full lifetime access</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">devices</span>
+<span>Access on mobile and TV</span>
+</div>
+<div class="flex items-center gap-3 text-sm text-[#111618]/80 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px] text-primary">workspace_premium</span>
+<span>Certificate of completion</span>
+</div>
+</div>
+</div>
+<div class="border-t border-[#dbe2e6] dark:border-gray-700 bg-[#f6f7f8] dark:bg-gray-800 p-4">
+<div class="flex items-center justify-between text-sm font-bold text-[#111618] dark:text-white">
+<span>Share this course</span>
+<div class="flex gap-2 text-[#617c89]">
+<button class="hover:text-primary"><span class="material-symbols-outlined text-[20px]">content_copy</span></button>
+<button class="hover:text-primary"><span class="material-symbols-outlined text-[20px]">share</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Course Mini Card -->
+<div class="rounded-xl border border-[#dbe2e6] dark:border-gray-700 bg-white dark:bg-surface-dark p-4">
+<h5 class="mb-4 text-sm font-bold text-[#111618] dark:text-white">Students also bought</h5>
+<div class="flex gap-3">
+<div class="h-16 w-16 shrink-0 rounded bg-gray-200 bg-cover bg-center" data-alt="Advanced Python course thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3GiKvnNBaiUmd6TchVghMFUR_OhfzbqIprFCeYDXXm3vvO8IbEUtbG_5CNJuNSKAREjEgKE_cWMvwKVdboBCF_Zv-xBrNQGWiRBOwDuYPmtrxvvF8ZrR57TLzJqs_fLVdQqjBsrX4ZaXcRvRD9wNxmaXZx8-BfKR3WUMUUruODQE7PWEncFjwBYQ4FPocwv4RtDvCr6MUS7oRA21hPZ-MmomQ9-oVDwxGwv0YBi-BrAikDKFCANcEhkDHl8BmXbxBhRtbIVfRIp5Q");'></div>
+<div>
+<h6 class="line-clamp-2 text-sm font-bold leading-tight text-[#111618] dark:text-white hover:text-primary cursor-pointer">Advanced Python Programming for Engineers</h6>
+<p class="mt-1 text-xs font-bold text-[#111618] dark:text-white">$34.99</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

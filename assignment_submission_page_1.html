@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Certificate Download &amp; Verification Page</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', 'Noto Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }.bg-paper {
+            background-color: #ffffff;
+            background-image: radial-gradient(#f0f0f0 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col text-[#111618] dark:text-[#e0e0e0]">
+<header class="sticky top-0 z-50 bg-white dark:bg-[#1a2c35] border-b border-[#f0f3f4] dark:border-[#2a3c45] shadow-sm">
+<div class="max-w-[1440px] mx-auto px-4 sm:px-8 py-3 flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#111618] dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Student Portal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Home</a>
+<a class="text-primary text-sm font-medium leading-normal transition-colors" href="#">Courses</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Grades</a>
+<a class="text-[#617c89] dark:text-[#a0b0b9] hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal transition-colors" href="#">Calendar</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="hidden md:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-[#f0f3f4] dark:bg-[#23333e]">
+<div class="text-[#617c89] flex items-center justify-center pl-4 pr-2">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-[#111618] dark:text-white text-sm focus:ring-0 placeholder:text-[#617c89]" placeholder="Search courses..."/>
+</div>
+</label>
+<button class="flex items-center justify-center rounded-full size-10 bg-[#f0f3f4] dark:bg-[#23333e] text-[#111618] dark:text-white hover:bg-[#e0e3e4] dark:hover:bg-[#2f424e] transition-colors relative">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border border-white dark:border-[#23333e]"></span>
+</button>
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-white dark:ring-[#1a2c35]" data-alt="Student profile avatar showing a smiling young person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_8fDPdDHLM93M8OQ3nQnCSoQbLxMx20OC0SQCaqYlzQf2e5BZV3AVGvbkW_0r8UMFlSqPxoOwSoF7kqZ67qDE-oRxZud-E3whNvmvbpPTOKXRDRUgnDIFfakTrlcba15-sVqEAVgJbfffRCdIPu2K5OgqGL_j2uUb5Wn6fCFgyNcKH7P_GuB2bAXxnsmKvDQCOfzixCMfDwj8wQ1-tva0MY-Dl_6gf2rAR44XdkgjcBOtaVn1mkjndxLC7EDGAK3HA_DwPKVf66hj");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-[1280px] mx-auto px-4 sm:px-8 py-8">
+<div class="flex flex-wrap items-center gap-2 mb-8 text-sm">
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">My Learning</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="text-[#617c89] dark:text-[#94a3b8] hover:text-primary transition-colors" href="#">Certificates</a>
+<span class="text-[#617c89] dark:text-[#94a3b8] material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-[#111618] dark:text-white font-medium">Art History 101</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-8 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<span class="flex items-center justify-center size-8 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-full">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</span>
+<h1 class="text-[#111618] dark:text-white text-3xl font-bold leading-tight tracking-tight">
+                        Course Certificate
+                    </h1>
+</div>
+<p class="text-[#617c89] dark:text-[#94a3b8] text-base">
+                    Issued on October 24, 2023 • Course 101: Art History
+                </p>
+</div>
+<div class="w-full bg-gray-100 dark:bg-[#1a2c35] p-2 sm:p-4 rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45]">
+<div class="bg-paper relative w-full aspect-[1.414/1] md:aspect-video shadow-md p-6 sm:p-10 md:p-14 flex flex-col items-center text-center justify-between border border-gray-200">
+<div class="absolute inset-4 sm:inset-6 border-4 border-double border-[#13a4ec]/30 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col items-center gap-4">
+<div class="size-16 bg-[#13a4ec] text-white rounded-full flex items-center justify-center mb-2 shadow-sm">
+<span class="material-symbols-outlined text-4xl">school</span>
+</div>
+<h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 tracking-wide uppercase">Certificate</h2>
+<span class="text-sm sm:text-base font-serif italic text-gray-500 tracking-widest uppercase">Of Completion</span>
+</div>
+<div class="relative z-10 my-auto w-full max-w-2xl">
+<p class="text-gray-600 mb-4 font-serif text-lg">This certifies that</p>
+<h3 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#111618] mb-4 pb-4 border-b border-gray-300 inline-block px-12">
+                            Alex Morgan
+                        </h3>
+<p class="text-gray-600 mb-2 font-serif text-lg">Has successfully completed the course</p>
+<h4 class="text-xl sm:text-2xl font-bold text-[#13a4ec] font-serif">History of Modern Art: Realism to Impressionism</h4>
+</div>
+<div class="relative z-10 w-full flex justify-between items-end mt-8 px-4 sm:px-12">
+<div class="flex flex-col items-center gap-1">
+<span class="font-serif italic text-xl sm:text-2xl text-gray-800" style="font-family: 'Playfair Display', serif;">Sarah Jenkins</span>
+<span class="border-t border-gray-400 w-32 sm:w-40 pt-1 text-xs uppercase tracking-wider text-gray-500">Instructor</span>
+</div>
+<div class="hidden sm:block size-16 sm:size-20 opacity-80 mix-blend-multiply">
+<div class="size-full rounded-full border-2 border-dashed border-[#13a4ec] flex items-center justify-center text-[#13a4ec]">
+<span class="material-symbols-outlined text-4xl">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-1">
+<span class="font-sans font-medium text-lg text-gray-800">Oct 24, 2023</span>
+<span class="border-t border-gray-400 w-32 sm:w-40 pt-1 text-xs uppercase tracking-wider text-gray-500">Date Issued</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary hover:bg-sky-500 text-white font-bold py-3 px-6 rounded-lg transition-all shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined">download</span>
+                    Download PDF
+                </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-white dark:bg-[#23333e] border border-[#e0e0e0] dark:border-[#2a3c45] hover:bg-gray-50 dark:hover:bg-[#2f424e] text-[#111618] dark:text-white font-medium py-3 px-6 rounded-lg transition-colors">
+<span class="material-symbols-outlined">image</span>
+                    Download JPG
+                </button>
+<button class="flex items-center justify-center gap-2 bg-[#0077b5] hover:bg-[#006396] text-white font-medium py-3 px-6 rounded-lg transition-colors shadow-sm">
+<span class="material-symbols-outlined">share</span>
+<span class="hidden sm:inline">Add to LinkedIn</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-6">
+<div class="bg-white dark:bg-[#1a2c35] rounded-xl shadow-sm border border-[#e0e0e0] dark:border-[#2a3c45] overflow-hidden">
+<div class="p-4 border-b border-[#f0f3f4] dark:border-[#2a3c45] bg-gray-50/50 dark:bg-[#1e323c] flex items-center gap-2">
+<span class="material-symbols-outlined text-[#13a4ec]">verified_user</span>
+<h3 class="text-base font-bold text-[#111618] dark:text-white">Certificate Authenticity</h3>
+</div>
+<div class="p-6 flex flex-col gap-6">
+<div class="flex flex-col items-center justify-center gap-3">
+<div class="bg-white p-3 rounded-lg border border-gray-200 shadow-sm">
+<span class="material-symbols-outlined text-[100px] text-[#111618] leading-none">qr_code_2</span>
+</div>
+<p class="text-xs text-center text-[#617c89] dark:text-[#94a3b8] max-w-[200px]">
+                            Scan to verify authenticity immediately.
+                        </p>
+</div>
+<hr class="border-[#f0f3f4] dark:border-[#2a3c45]"/>
+<div class="flex flex-col gap-4">
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase text-[#617c89] dark:text-[#94a3b8] tracking-wider">Credential ID</label>
+<div class="flex items-center gap-2 bg-[#f6f7f8] dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] rounded-lg p-2 group transition-colors focus-within:ring-2 focus-within:ring-primary/20 focus-within:border-primary">
+<code class="flex-1 font-mono text-sm text-[#111618] dark:text-white font-medium truncate">CERT-8842-XJ9L</code>
+<button class="p-1.5 rounded-md hover:bg-gray-200 dark:hover:bg-[#2a3c45] text-[#617c89] transition-colors" title="Copy ID">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase text-[#617c89] dark:text-[#94a3b8] tracking-wider">Verification URL</label>
+<div class="flex items-center gap-2 bg-[#f6f7f8] dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] rounded-lg p-2 group transition-colors focus-within:ring-2 focus-within:ring-primary/20 focus-within:border-primary">
+<span class="flex-1 text-sm text-[#617c89] dark:text-white truncate">portal.school.edu/verify/8842...</span>
+<button class="p-1.5 rounded-md hover:bg-gray-200 dark:hover:bg-[#2a3c45] text-[#617c89] transition-colors" title="Copy Link">
+<span class="material-symbols-outlined text-[18px]">link</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-[#1a2c35] rounded-xl border border-primary/20 dark:border-[#2a3c45] p-6">
+<h3 class="text-base font-bold text-[#111618] dark:text-white mb-2">Verify Another Certificate</h3>
+<p class="text-sm text-[#617c89] dark:text-[#94a3b8] mb-4">
+                    Have a code from another student or certificate? Check it here.
+                </p>
+<form class="flex flex-col gap-3">
+<input class="w-full bg-white dark:bg-[#101c22] border border-[#e0e0e0] dark:border-[#2a3c45] rounded-lg px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/50 focus:border-primary placeholder:text-[#94a3b8]" placeholder="Enter Certificate ID" type="text"/>
+<button class="flex items-center justify-center gap-2 w-full bg-[#111618] dark:bg-white text-white dark:text-[#111618] font-bold py-2.5 rounded-lg text-sm hover:opacity-90 transition-opacity" type="button">
+                        Verify Code
+                    </button>
+</form>
+</div>
+<p class="text-xs text-center text-[#617c89] dark:text-[#94a3b8] px-4">
+                Need help? Contact <a class="underline hover:text-primary" href="#">Student Support</a>.
+            </p>
+</div>
+</div>
+</main>
+
+</body></html>

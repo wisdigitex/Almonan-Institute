@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Online Courses - Student Portal</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13a4ec",
+                        "primary-dark": "#0b8acb",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a262d",
+                        "text-main": "#111618",
+                        "text-secondary": "#617c89",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-white antialiased transition-colors duration-200">
+<div class="flex h-screen w-full overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="hidden md:flex flex-col w-72 border-r border-gray-200 dark:border-gray-800 bg-surface-light dark:bg-surface-dark h-full">
+<div class="flex flex-col h-full p-4 justify-between">
+<div class="flex flex-col gap-6">
+<!-- User Profile Snippet -->
+<div class="flex gap-3 items-center px-2">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border-2 border-gray-100 dark:border-gray-700" data-alt="Portrait of a smiling male student" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOo347kqQLWAjYg5mtXel_wi1R_bEm7lPQ9mtbxeMdqEBUk8oA_Gu5rV_NWhWTYB0REVN7aFrVKd2RcMxAc0Dg-VWXwN1IlQZN5u7wYpXnbh0qGCogzz-YB5wxIMMtDXpkfzYO3vZyIrLYx4OdL2I9YsyA4h_CLq22jBYaYj8FRt8F7ZzxxOzdzzNNGJUELp038sPx41KiDXXHfx0frBSwTwdW5TzNxyx2YdticXtWsgwFifpqmOBrcUOoZZj_wxU3tpvVx1Y5wBoH");'>
+</div>
+<div class="flex flex-col">
+<h1 class="text-text-main dark:text-white text-base font-bold">Alex Johnson</h1>
+<p class="text-text-secondary dark:text-gray-400 text-xs font-normal">Online Student</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-main dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary">dashboard</span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<!-- Active State -->
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg bg-primary/10 text-primary" href="#">
+<span class="material-symbols-outlined material-symbols-filled">book_2</span>
+<span class="text-sm font-medium">My Courses</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-main dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary">school</span>
+<span class="text-sm font-medium">Grades</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-main dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary">calendar_month</span>
+<span class="text-sm font-medium">Schedule</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-main dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors group" href="#">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-primary">support_agent</span>
+<span class="text-sm font-medium">Support</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Action -->
+<div class="px-2">
+<button class="flex items-center gap-3 px-3 py-3 w-full rounded-lg text-red-500 hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm font-medium">Log Out</span>
+</button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-full overflow-y-auto overflow-x-hidden relative">
+<!-- Mobile Header (Visible only on small screens) -->
+<div class="md:hidden flex items-center justify-between p-4 bg-surface-light dark:bg-surface-dark border-b border-gray-200 dark:border-gray-800 sticky top-0 z-20">
+<span class="font-bold text-lg">Student Portal</span>
+<button class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="flex-1 max-w-[1400px] w-full mx-auto p-4 md:p-8 lg:p-10 flex flex-col gap-8">
+<!-- Page Header -->
+<header class="flex flex-col gap-2">
+<div class="flex flex-wrap justify-between items-end gap-4">
+<div>
+<h1 class="text-3xl md:text-4xl font-black tracking-tight text-text-main dark:text-white">My Online Courses</h1>
+<p class="text-text-secondary dark:text-gray-400 mt-2 text-base">Welcome back, Alex. You have <span class="text-primary font-semibold">3 assignments</span> due this week.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 p-2.5 rounded-full shadow-sm hover:text-primary transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2.5 w-2 h-2 bg-red-500 rounded-full border border-white dark:border-surface-dark"></span>
+</button>
+<button class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 p-2.5 rounded-full shadow-sm hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Search & Filters -->
+<section class="flex flex-col lg:flex-row gap-4 justify-between items-start lg:items-center bg-white dark:bg-surface-dark p-4 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800">
+<!-- Search Bar -->
+<div class="w-full lg:w-96 relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-background-light dark:bg-[#101c22] border-none rounded-lg py-2.5 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/50 text-text-main dark:text-white placeholder-gray-400 transition-all" placeholder="Search for courses..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 lg:pb-0 w-full lg:w-auto no-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 rounded-lg bg-primary text-white text-sm font-medium shadow-sm shadow-primary/30 transition-transform hover:scale-105">
+                            All Courses
+                        </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-lg bg-background-light dark:bg-[#101c22] text-text-secondary dark:text-gray-400 hover:text-text-main dark:hover:text-white text-sm font-medium transition-colors">
+                            Active (4)
+                        </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-lg bg-background-light dark:bg-[#101c22] text-text-secondary dark:text-gray-400 hover:text-text-main dark:hover:text-white text-sm font-medium transition-colors">
+                            Completed
+                        </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-lg bg-background-light dark:bg-[#101c22] text-text-secondary dark:text-gray-400 hover:text-text-main dark:hover:text-white text-sm font-medium transition-colors flex items-center gap-1">
+<span>More Filters</span>
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+</button>
+</div>
+</section>
+<!-- Main Grid Layout -->
+<div class="flex flex-col xl:flex-row gap-8 items-start">
+<!-- Course Grid (Left Side) -->
+<div class="flex-1 w-full grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1 -->
+<article class="group bg-white dark:bg-surface-dark rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Abstract blue geometric shapes representing mathematics" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjyKrsBqy1KlDo-3Gs0NY2LMIG3rf819grg0Wqn-MIjZgBWjYkUtPDQ9MfNTOJOCtXTmFMOePefO4iXhjjvToVU2tquFR955uHLvS0vSbrKEGkJ-sPg4Kgoe2iHNbu47GaySKKHAK3LZVPMHpydr4H_I5pQFHm851KVcNqsJAhAnHyEsTs0iJuRIOvgPVycJKRFgoEPNFmPhW1VLGmr-PHgt2ipK4R7D6rugbESof0h_yW30_K2N35rPNQjJe25r65W_Jy5NWysbbA");'>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-text-main dark:text-white shadow-sm">
+                                    MATH 201
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-4">
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white leading-tight mb-1">Advanced Mathematics</h3>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instructor: Dr. Sarah Smith</p>
+</div>
+<!-- Progress -->
+<div class="mt-auto flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="text-xs font-medium text-text-secondary dark:text-gray-400">Course Progress</span>
+<span class="text-xs font-bold text-primary">75%</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[75%] rounded-full"></div>
+</div>
+</div>
+<div class="pt-2 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-2">
+<button class="bg-primary hover:bg-primary-dark text-white px-5 py-2 rounded-lg text-sm font-medium transition-colors shadow-lg shadow-primary/20 flex-1">
+                                        Continue
+                                    </button>
+<div class="flex gap-1">
+<button class="p-2 text-gray-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" title="Syllabus">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</button>
+<button class="p-2 text-gray-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" title="Zoom Link">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-white dark:bg-surface-dark rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Laptop with code on screen and coffee cup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqOqckr1W7y6UBCKbcuhueretVfO6O24mtUoJucLsUTQf7kARwIYxVRGlf08MJZK9nVmd9JOqhEH2Rsr8jf9DsAHQEiG7kWFd3TcqYZXPsvKAhJxBL8jcn_OxzW7U0KGmjlK2ncBPUYVrJtELyKbFHCGdGbBh741u3IP9amrkP3_MdI-bSDeRDiMt3o_-hu7wEWQHKx-shQnizkJpQ0lKMSFEJ6lHk5zrHpif0AYpsms__Dhym4XyzM7qOf4UF1ZWyk8v6MfIHwjLM");'>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-text-main dark:text-white shadow-sm">
+                                    CS 101
+                                </div>
+<div class="absolute bottom-3 left-3 bg-red-500 text-white px-2 py-0.5 rounded text-[10px] font-bold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> Due Tomorrow
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-4">
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white leading-tight mb-1">Intro to UX Design</h3>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instructor: Prof. Alan Kay</p>
+</div>
+<!-- Progress -->
+<div class="mt-auto flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="text-xs font-medium text-text-secondary dark:text-gray-400">Course Progress</span>
+<span class="text-xs font-bold text-orange-400">30%</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-orange-400 w-[30%] rounded-full"></div>
+</div>
+</div>
+<div class="pt-2 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-2">
+<button class="bg-primary hover:bg-primary-dark text-white px-5 py-2 rounded-lg text-sm font-medium transition-colors shadow-lg shadow-primary/20 flex-1">
+                                        Continue
+                                    </button>
+<div class="flex gap-1">
+<button class="p-2 text-gray-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" title="Syllabus">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</button>
+<button class="p-2 text-gray-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" title="Resources">
+<span class="material-symbols-outlined text-[20px]">folder</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-white dark:bg-surface-dark rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Digital marketing analytics chart on tablet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWHH-pwMm0t2n1FffGfzI7GtgeWi2ZWXQTIy5GflU3D4VSiM5VFnhnSDkgAOlxcjXgXMdI_V5f_-SyyFEsTnp-hv7BfhI55g3s5-IrGXKvYvffOtloFqUCaukTd9Y_hIqxf8wJKSrNjVNzrnGrsVvMgCgpzx6SRL5B1cm5Tb3jmIkpzjTqOYn3gl1LqeISthCmblLpUxw3iLDb-n-osWz9VIE4kVNmhhWCsoUNqHg4CVkBkkWkuLaQ_1lgFFG8WaXoXCN8qUSxHMni");'>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-text-main dark:text-white shadow-sm">
+                                    MKT 305
+                                </div>
+<div class="absolute top-3 left-3 bg-primary text-white px-2 py-0.5 rounded-full text-[10px] font-bold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] material-symbols-filled">campaign</span> New Announcement
+                                </div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-4">
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white leading-tight mb-1">Digital Marketing 101</h3>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instructor: Emily Blunt</p>
+</div>
+<!-- Progress -->
+<div class="mt-auto flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="text-xs font-medium text-text-secondary dark:text-gray-400">Course Progress</span>
+<span class="text-xs font-bold text-green-500">10%</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-green-500 w-[10%] rounded-full"></div>
+</div>
+</div>
+<div class="pt-2 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-2">
+<button class="bg-primary hover:bg-primary-dark text-white px-5 py-2 rounded-lg text-sm font-medium transition-colors shadow-lg shadow-primary/20 flex-1">
+                                        Start
+                                    </button>
+<div class="flex gap-1">
+<button class="p-2 text-gray-400 hover:text-primary hover:bg-primary/5 rounded-lg transition-colors" title="Syllabus">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</button>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-white dark:bg-surface-dark rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full opacity-60 hover:opacity-100 grayscale hover:grayscale-0">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Code editor showing python script" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBEZRF4QBpWwuPG_hs-41UOxqwnejDS3_xTBbHtSjlD4IVCi9tjF0DtQ99pWeritpOm8raUSG1bIqCP4y8v9HZnAphjTgmkcPMd2XMFijhDxYHFY8NKnroFgeQUg4yUnWIKp4PiH-PWc_5pWFAH_QNaVGoWzj75Y-yRNVKE-niUmAqSN4-VUGdmk-bPBq2JtDqyVaZrLu8FNKnPSU2YDx8Q2VPsYm9V2lhbAcxHmHSM9kD2xEB-kwcFxB6kjP_-0-3STPbFtYVexAJd");'>
+</div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded text-xs font-bold text-text-main dark:text-white shadow-sm">
+                                    PY 101
+                                </div>
+<div class="absolute inset-0 bg-white/30 dark:bg-black/30 flex items-center justify-center">
+<span class="bg-white dark:bg-black px-3 py-1 rounded-full text-xs font-bold shadow-sm">Not Started</span>
+</div>
+</div>
+<div class="p-5 flex flex-col flex-1 gap-4">
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white leading-tight mb-1">Introduction to Python</h3>
+<p class="text-sm text-text-secondary dark:text-gray-400">Instructor: David Lee</p>
+</div>
+<!-- Progress -->
+<div class="mt-auto flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="text-xs font-medium text-text-secondary dark:text-gray-400">Course Progress</span>
+<span class="text-xs font-bold text-gray-400">0%</span>
+</div>
+<div class="h-2 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-gray-300 w-0 rounded-full"></div>
+</div>
+</div>
+<div class="pt-2 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-2">
+<button class="bg-white border border-gray-200 text-text-main dark:bg-gray-800 dark:border-gray-700 dark:text-white px-5 py-2 rounded-lg text-sm font-medium transition-colors hover:bg-gray-50 dark:hover:bg-gray-700 flex-1">
+                                        View Details
+                                    </button>
+</div>
+</div>
+</article>
+</div>
+<!-- Right Sidebar Widgets -->
+<div class="w-full xl:w-80 shrink-0 flex flex-col gap-6">
+<!-- Upcoming Deadlines Widget -->
+<div class="bg-white dark:bg-surface-dark rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 p-5">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-bold text-lg text-text-main dark:text-white">Upcoming Deadlines</h2>
+<button class="text-primary text-sm font-medium hover:underline">View Calendar</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Deadline Item 1 -->
+<div class="flex gap-3 items-start group">
+<div class="bg-red-50 dark:bg-red-900/20 text-red-500 rounded-lg w-12 h-12 flex flex-col items-center justify-center shrink-0">
+<span class="text-[10px] uppercase font-bold">Oct</span>
+<span class="text-lg font-bold leading-none">12</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-sm text-text-main dark:text-white group-hover:text-primary transition-colors cursor-pointer">Calculus Quiz 3</p>
+<p class="text-xs text-text-secondary dark:text-gray-400">Advanced Mathematics</p>
+<span class="text-[10px] text-red-500 font-medium mt-1 bg-red-50 dark:bg-red-900/20 px-1.5 py-0.5 rounded w-fit">Urgent • Due 11:59 PM</span>
+</div>
+</div>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<!-- Deadline Item 2 -->
+<div class="flex gap-3 items-start group">
+<div class="bg-gray-100 dark:bg-gray-800 text-text-secondary dark:text-gray-400 rounded-lg w-12 h-12 flex flex-col items-center justify-center shrink-0">
+<span class="text-[10px] uppercase font-bold">Oct</span>
+<span class="text-lg font-bold leading-none">15</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-sm text-text-main dark:text-white group-hover:text-primary transition-colors cursor-pointer">Marketing Essay Draft</p>
+<p class="text-xs text-text-secondary dark:text-gray-400">Digital Marketing 101</p>
+</div>
+</div>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<!-- Deadline Item 3 -->
+<div class="flex gap-3 items-start group">
+<div class="bg-gray-100 dark:bg-gray-800 text-text-secondary dark:text-gray-400 rounded-lg w-12 h-12 flex flex-col items-center justify-center shrink-0">
+<span class="text-[10px] uppercase font-bold">Oct</span>
+<span class="text-lg font-bold leading-none">18</span>
+</div>
+<div class="flex flex-col">
+<p class="font-semibold text-sm text-text-main dark:text-white group-hover:text-primary transition-colors cursor-pointer">User Persona Research</p>
+<p class="text-xs text-text-secondary dark:text-gray-400">Intro to UX Design</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Resources Widget -->
+<div class="bg-primary/5 rounded-xl border border-primary/10 p-5">
+<h2 class="font-bold text-lg text-text-main dark:text-white mb-3">Student Resources</h2>
+<ul class="flex flex-col gap-2">
+<li>
+<a class="flex items-center gap-2 p-2 rounded-lg hover:bg-white dark:hover:bg-surface-dark transition-colors group" href="#">
+<div class="bg-white dark:bg-surface-dark p-1.5 rounded-md shadow-sm text-primary">
+<span class="material-symbols-outlined text-[20px]">library_books</span>
+</div>
+<span class="text-sm font-medium text-text-secondary dark:text-gray-300 group-hover:text-primary">Online Library</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-2 p-2 rounded-lg hover:bg-white dark:hover:bg-surface-dark transition-colors group" href="#">
+<div class="bg-white dark:bg-surface-dark p-1.5 rounded-md shadow-sm text-primary">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<span class="text-sm font-medium text-text-secondary dark:text-gray-300 group-hover:text-primary">IT Help Desk</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-2 p-2 rounded-lg hover:bg-white dark:hover:bg-surface-dark transition-colors group" href="#">
+<div class="bg-white dark:bg-surface-dark p-1.5 rounded-md shadow-sm text-primary">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+</div>
+<span class="text-sm font-medium text-text-secondary dark:text-gray-300 group-hover:text-primary">Student Forum</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
